@@ -13,6 +13,7 @@ LOOKUP = ({r["trackId"]: r for r in json.load(open(f"{SRC}/lookup.json"))["resul
           if os.path.exists(f"{SRC}/lookup.json") else {})   # only the full build needs App Store data
 V = 6   # cache-buster for site.css / site.js
 E = html.escape
+LIVE_COUNT = len(APPS) + 1   # APPS plus Cleanee (App Store id 6826026326), whose page apps/cleanee/ is hand-written
 
 
 def lum(hexc):
@@ -287,7 +288,7 @@ def build_home():
       <div class="panel">
         <h3 id="ab">About Prater Apps</h3>
         <p>Prater Apps LLC is an independent studio in Eastpointe, Michigan, founded by Courtney Prater. Our focus is communication technology for nonspeaking and minimally verbal people and the people who support them.</p>
-        <p>Courtney has built and shipped {len(APPS)} apps to the App Store as a solo founder, across iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay. YAPPP is where that work comes together.</p>
+        <p>Courtney has built and shipped {LIVE_COUNT} apps to the App Store as a solo founder, across iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay. YAPPP is where that work comes together.</p>
         <p><a href="/apps/">See every Prater Apps app →</a></p>
       </div>
       <div class="panel" id="support">
