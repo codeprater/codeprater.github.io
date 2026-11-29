@@ -45,7 +45,7 @@ Five ways to play
 - Jump to the Music: the song switches mid-round, and you have to stay on beat to stay in
 - Four Square: the playground classic, played to the music
 
-Your crew, your court, your music
+Your crew, court and music
 - Pick from a crew of 13 athletes
 - Jump on eight Detroit courts
 - Play to Apple Music, the original game tracks or your own audio files, or turn the music off and follow a visual beat
