@@ -253,11 +253,11 @@ def build_home():
   <section class="sec wrap" id="demo" aria-labelledby="dm">
     <div class="demo">
       <div class="demo-video">
-        <video src="/media/yappp-promo.mp4" poster="/media/yappp-promo.jpg" controls muted playsinline preload="metadata"
-               aria-label="60-second demo: making a Dad photo tile and a Thank You sign-language video tile in YAPPP"></video>
+        <video src="/media/yappp-loop.mp4" poster="/media/yappp-loop.jpg" autoplay loop muted playsinline controls preload="auto"
+               aria-label="10-second looping demo: making a Dad photo tile and a Thank You sign-language video tile in YAPPP"></video>
       </div>
       <div class="demo-copy">
-        <p class="eyebrow-dark">See it in 60 seconds</p>
+        <p class="eyebrow-dark">See it in 10 seconds</p>
         <h2 id="dm">Make any word a tile.</h2>
         <ol>
           <li><b>New Tile.</b> Settings → Add Cards → New Tile.</li>
@@ -266,6 +266,7 @@ def build_home():
           <li><b>Tap to speak.</b> It's on the board. Tap it and YAPPP says the word, and video tiles sign it too.</li>
         </ol>
         <a class="btn" href="{store_url(flag)}" target="_blank" rel="noopener" style="{theme(flag)}">Get YAPPP on the App Store</a>
+        <p style="margin-top:14px"><a href="/media/yappp-promo.mp4">Watch the full 60-second walkthrough →</a></p>
       </div>
     </div>
   </section>
