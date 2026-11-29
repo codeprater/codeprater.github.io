@@ -13,7 +13,7 @@ LOOKUP = ({r["trackId"]: r for r in json.load(open(f"{SRC}/lookup.json"))["resul
           if os.path.exists(f"{SRC}/lookup.json") else {})   # only the full build needs App Store data
 V = 6   # cache-buster for site.css / site.js
 E = html.escape
-LIVE_COUNT = len(APPS) + 1   # APPS plus Cleanee (App Store id 6826026326), whose page apps/cleanee/ is hand-written
+LIVE_COUNT = len(APPS)
 
 
 def lum(hexc):
@@ -361,6 +361,14 @@ def stars(r):
     return "★" * full + "☆" * (5 - full)
 
 
+def support_links(app):
+    """Support / privacy links for an app page. An app with its own service site lists them in app['links']."""
+    if app.get("links"):
+        return "\n          ".join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(label)} <span>↗</span></a>' for label, u in app["links"])
+    return (f'<a href="mailto:courtney@praterapps.com?subject={E(app["name"])}%20support">Get support <span>›</span></a>\n'
+            '          <a href="/privacy.html">Privacy Policy <span>›</span></a>')
+
+
 def build_app(app):
     lk = LOOKUP[app["id"]]
     url = store_url(app)
@@ -384,7 +392,7 @@ def build_app(app):
     more = (same + [a for a in others if a not in same])[:6]
     size = lk.get("fileSizeBytes")
     size_txt = f"{int(size) / 1e6:.0f} MB" if size else "—"
-    info = [("Developer", "Prater Apps LLC"), ("Category", lk.get("primaryGenreName", app["cat"])), ("Price", lk.get("formattedPrice", "")),
+    info = [("Developer", "Prater Apps LLC"), ("App Store name", app.get("full", "") if app.get("show_store_name") else ""), ("Category", lk.get("primaryGenreName", app["cat"])), ("Price", lk.get("formattedPrice", "")),
             ("Age rating", lk.get("contentAdvisoryRating", "")), ("Size", size_txt), ("Version", lk.get("version", "")),
             ("Requires", f'iOS {lk.get("minimumOsVersion", "")} or later')]
     info_html = "".join(f"<dt>{E(k)}</dt><dd>{E(str(v))}</dd>" for k, v in info if v)
@@ -420,13 +428,12 @@ def build_app(app):
   <section class="asec wrap" id="about-app" aria-labelledby="ft">
     <h2 id="ft">About {E(app['name'])}</h2>
     <div class="desc">
-      <div class="copy">{description_html(lk.get('description', ''))}</div>
+      <div class="copy">{description_html(app.get('desc') or lk.get('description', ''))}</div>
       <aside class="info" id="info" aria-label="Information">
         <dl>{info_html}</dl>
         <div class="links" id="support-app">
           <a href="{url}" target="_blank" rel="noopener">View on the App Store <span>↗</span></a>
-          <a href="mailto:courtney@praterapps.com?subject={E(app['name'])}%20support">Get support <span>›</span></a>
-          <a href="/privacy.html">Privacy Policy <span>›</span></a>
+          {support_links(app)}
         </div>
       </aside>
     </div>
@@ -735,6 +742,19 @@ def build_home_only():
 if __name__ == "__main__":
     if sys.argv[1:] == ["home"]:
         build_home_only()
+        sys.exit()
+    if sys.argv[1:2] == ["app"]:      # python3 build.py app <slug>: one app page, App Store data from _sitegen/onepage/<slug>.json
+        app = by_slug(sys.argv[2])
+        LOOKUP[app["id"]] = json.load(open(f"{GEN}/onepage/{app['slug']}.json"))
+        app["shots"] = [(u, False) for u in app.get("shot_urls", [])]
+        for a in APPS:
+            a.setdefault("shots", [])
+        listing = open(f"{OUT}/apps/index.html").read()      # prices for the "More from Prater Apps" tiles
+        for a in APPS:
+            m = re.search(r'<a class="tile" href="' + re.escape(app_url(a)) + r'".*?<div class="meta">[^<]*? · ([^<]*)</div>', listing, re.S)
+            if m and a["id"] not in LOOKUP:
+                LOOKUP[a["id"]] = {"formattedPrice": html.unescape(m.group(1))}
+        build_app(app)
         sys.exit()
     if sys.argv[1:] == ["soon"]:
         patch_soon()

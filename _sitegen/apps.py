@@ -44,6 +44,31 @@ APPS = [
          shot_urls=["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/15/c2/2415c24e-0265-0c76-7622-0c69ffc571c7/GORMEE-iPhone-01-Scan-1206x2622.png/600x1304bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/06/ac/7d06acef-f737-9e6c-6d7a-6708c60a2ac3/GORMEE-iPhone-02-Tools-1206x2622.png/600x1304bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/aa/7b/74aa7b19-211a-a1a2-e99b-a5121e93c10d/GORMEE-iPhone-03-Receipt-Import-1206x2622.png/600x1304bb.jpg"]),
+    # Cleanee (App Store title "Cleaneey"). Images load from the App Store. desc and links are written here because
+    # the service has its own site for plans, support, privacy and terms. Page: python3 build.py app cleanee
+    dict(id=6826026326, slug="cleanee", name="Cleanee", full="Cleaneey", show_store_name=True,
+         tagline="Hotel laundry pickup and delivery for production crews.",
+         cat="Productivity", accent="#4DB6DC", deep="#0E2F45", tint="#E1F3F9",
+         icon_url="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/8b/3b998baf-afac-66ba-d5d2-31ad88ee809a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+         shot_urls=["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/17/7a/c5177a85-9073-b231-1159-ef47d34b92b8/01_IMG_4982.png/600x1304bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/00/2f/f6002fb7-fe09-3429-3d38-fdd8a3003819/02_IMG_4983.png/600x1304bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/25/4d/0b254d19-f8b1-3484-7776-adc05e2dd5f5/03_IMG_4984.png/600x1304bb.jpg"],
+         links=[("Cleanee service details", "https://cleanee-7d92a.web.app/"), ("Contact Cleanee support", "https://cleanee-7d92a.web.app/support"),
+                ("Privacy policy", "https://cleanee-7d92a.web.app/privacy"), ("Terms of service", "https://cleanee-7d92a.web.app/terms")],
+         desc="""Cleanee is hotel laundry pickup for touring production staff and crew. Leave your tagged bag outside your hotel room. Cleanee washes, dries and folds it, then returns it to the front desk for you to collect after wrap.
+
+How it works
+- Choose your service and detergent
+- Scan the QR tag on your bag
+- Schedule a pickup from your iPhone or Apple Watch, or ask Siri
+- Follow progress with Live Activities on supported iPhones
+- Check the proof photos and item count, then show your handoff code at the front desk
+
+Plans
+- Crew Plan, $99 a month: up to two bags in any 7 days, plus dry cleaner runs. Dry cleaning fees are charged separately.
+- Pay Per Wash, $35: book a single pickup and pay with Apple Pay or a card.
+
+Pause or cancel the Crew Plan in Settings at any time. Cleanee runs at supported tour stops."""),
 ]
 
 PLUGGEDIN = dict(slug="pluggedin", name="PluggedIn", tagline="Hire local help or earn on your schedule. Every job verified.",
