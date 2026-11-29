@@ -25,8 +25,36 @@ APPS = [
          cat="Productivity", accent="#D4A62A", deep="#1A1814", tint="#F8EFD6"),
     dict(id=6807252430, slug="pewhipee", name="PeWhipee", tagline="Memory games made from your own photos.",
          cat="Games", accent="#D9608E", deep="#3A1426", tint="#FBE1EB"),
+    # Version 1.1.0 (Nov 2026): icon and screenshots load from the App Store; the app is landscape-only now.
+    # Page: python3 build.py app double-jumpx (App Store facts in onepage/double-jumpx.json)
     dict(id=6762622197, slug="double-jumpx", name="Double Jumpx", tagline="A stylish jump-rope rhythm game.",
-         cat="Games", accent="#E23CC8", deep="#1C1240", tint="#FCE0F6"),
+         cat="Games", accent="#E23CC8", deep="#1C1240", tint="#FCE0F6", shots_land=True,
+         icon_url="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/32/0c/f0320cf2-ef0e-5ccf-2e3e-06ab81284009/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+         shot_urls=["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/5f/34/005f3453-a61a-79aa-abd1-3a008da7c845/dj-01.png/1200x1200bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/b2/95/9fb29534-5921-276f-ca74-01bc969f8d72/dj-02.png/1200x1200bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/ee/81/aeee8126-06de-cd28-5992-6b64dc75f878/dj-03.png/1200x1200bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/5c/6a/905c6a8e-0993-804e-d1b7-bfd09ba30c35/dj-04.png/1200x1200bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/05/88/b9058813-3e0f-aa71-d504-de93f27dec13/dj-05.png/1200x1200bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/82/94/04829453-530d-2f54-7372-6b696f4b8501/dj-06.png/1200x1200bb.jpg"],
+         desc="""Double Jumpx is a fast, stylish rhythm game built around the feel of real jump rope timing. Version 1.1 turns it into a full set of playground games: catch the beat, stay airborne, and keep your spot on the court.
+
+Five ways to play
+- Solo: you, one rope and the beat
+- Double Dutch: two ropes, twice the timing
+- Speed Run: the rope keeps getting faster
+- Jump to the Music: the song switches mid-round, and you have to stay on beat to stay in
+- Four Square: the playground classic, played to the music
+
+Your crew, your court, your music
+- Pick from a crew of 13 athletes
+- Jump on eight Detroit courts
+- Play to Apple Music, the original game tracks or your own audio files, or turn the music off and follow a visual beat
+
+Made to feel real
+- Lifelike jump arcs, landings and stumbles
+- Haptics and beat cues that keep you in time
+- Reduced Motion option and VoiceOver support
+- Plays in landscape on iPhone and iPad"""),
     dict(id=6804324442, slug="wink-one", name="Wink One", tagline="Note-passing for real life.",
          cat="Social", accent="#E9A93A", deep="#1C2A60", tint="#FCEFD8"),
     dict(id=6758415886, slug="roozer-signals", name="ROOZER!", tagline="Send energy, mood and reaction without typing a paragraph.",

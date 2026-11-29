@@ -43,7 +43,7 @@ def prepare_assets():
         shutil.rmtree(dst)
     for app in APPS:
         if app.get("icon_url"):        # images served from the App Store, nothing to copy
-            app["shots"] = [(u, False) for u in app.get("shot_urls", [])]
+            app["shots"] = [(u, bool(app.get("shots_land"))) for u in app.get("shot_urls", [])]
             continue
         d = f"{dst}/{app['slug']}"
         os.makedirs(d, exist_ok=True)
@@ -444,6 +444,10 @@ def build_app(app):
   </section>
 </main>
 """ + FOOTER
+    if app.get("shot_urls"):      # App Store-hosted screenshots: set portrait / landscape framing from the real image size
+        fix = ("<script>document.querySelectorAll('.phone img,.gallery img').forEach(function(i){function f(){if(!i.naturalWidth)return;"
+               "i.parentElement.classList.toggle('land',i.naturalWidth>i.naturalHeight)}i.complete?f():i.addEventListener('load',f)})</script>")
+        page = page.replace("</main>", fix + "\n</main>", 1)
     base = f"/assets/apps/{app['slug']}/"
     page = re.sub(r'src="((?:icon|shot\d)\.jpg)"', lambda m: f'src="{app["icon_url"] if m.group(1) == "icon.jpg" and app.get("icon_url") else base + m.group(1)}"', page)
     d = f"{OUT}/apps/{app['slug']}"
@@ -714,7 +718,7 @@ def build_home_only():
     the repo (no App Store download needed). Set ASSETS_IN to a folder with lookup.json for prices/links."""
     for app in APPS:
         if app.get("icon_url"):
-            app["shots"] = [(u, False) for u in app.get("shot_urls", [])]
+            app["shots"] = [(u, bool(app.get("shots_land"))) for u in app.get("shot_urls", [])]
             continue
         d = f"{OUT}/assets/apps/{app['slug']}"
         app["shots"] = [(f, Image.open(f"{d}/{f}").width > Image.open(f"{d}/{f}").height)
@@ -746,7 +750,7 @@ if __name__ == "__main__":
     if sys.argv[1:2] == ["app"]:      # python3 build.py app <slug>: one app page, App Store data from _sitegen/onepage/<slug>.json
         app = by_slug(sys.argv[2])
         LOOKUP[app["id"]] = json.load(open(f"{GEN}/onepage/{app['slug']}.json"))
-        app["shots"] = [(u, False) for u in app.get("shot_urls", [])]
+        app["shots"] = [(u, bool(app.get("shots_land"))) for u in app.get("shot_urls", [])]
         for a in APPS:
             a.setdefault("shots", [])
         listing = open(f"{OUT}/apps/index.html").read()      # prices for the "More from Prater Apps" tiles
