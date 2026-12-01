@@ -284,6 +284,10 @@ def build_home():
     <div class="grid">{''.join(lane_card(a) for a in lane)}</div>
   </section>
 
+  <section class="sec wrap" aria-labelledby="release-news">
+    <h2 id="release-news">Release news</h2>
+    <p>Apple has approved <a href="/apps/honey-badger/">Honey Badger for iOS</a> and <a href="/apps/ahem/">Ahem.</a> for distribution.</p>
+  </section>
   <section class="sec wrap" id="about" aria-labelledby="ab">
     <div class="about">
       <div class="panel">
@@ -371,6 +375,7 @@ def support_links(app):
 
 
 def build_app(app):
+    release_note = '<p class="kicker">Approved for distribution on iOS</p>' if app["slug"] in ("ahem", "honey-badger") else ""
     lk = LOOKUP[app["id"]]
     url = store_url(app)
     shots = app["shots"]
@@ -418,6 +423,7 @@ def build_app(app):
         <img class="icon" src="icon.jpg" alt="{E(app['name'])} app icon" width="132" height="132">
         <div class="kicker">{E(app['cat'])}</div>
         <h1>{E(app['name'])}</h1>
+        {release_note}
         <p class="tag">{E(app['tagline'])}</p>
         {store_button(url)}
         <div class="facts">{facts_html}</div>
