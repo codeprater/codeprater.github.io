@@ -7,8 +7,38 @@ APPS = [
          cat="Social", accent="#E8734A", deep="#13202B", tint="#FFE9DD", featured=2),
     dict(id=6801964305, slug="hawt-potato", name="Hawt Potato", full="HAWT POTATO", tagline="A fast, fun hot-potato party game.",
          cat="Games", accent="#F26B1D", deep="#3A1406", tint="#FFE4CC", featured=3),
-    dict(id=6762436895, slug="aucommadate", name="Au'commadate", tagline="A touch-only communication board and family support app.",
-         cat="Communication", accent="#1074F2", deep="#062A5C", tint="#DDEBFF"),
+    dict(id=6762436895, slug="aucommadate", name="Au'commadate", tagline="Detroit date nights, planned for you.",
+         cat="Social", accent="#1074F2", deep="#062A5C", tint="#DDEBFF",
+         shot_urls=[f"/assets/apps/aucommadate/shot{i}.jpg" for i in range(1, 7)],
+         desc="""Au'commadate plans your date in Detroit so you don't have to. Say what you want in one sentence, pick a card, and go.
+
+SAY IT IN ONE SENTENCE
+Type or speak the way you talk: "dinner and live jazz downtown Saturday at 7, under $120." Ask Au'commadate comes back with full date ideas you can swipe through. Each one has the stops, the times and an estimated cost. Don't like one? Tell the coach what to change.
+
+EVERY STOP, PLANNED
+Choose a date and you get the whole plan: where to go first, when to leave, the forecast for the hours you'll be out, where to park, directions from stop to stop, and directions home. Add it to Calendar and Reminders in one tap.
+
+LINK UP
+Meeting someone who is coming from somewhere else? Enter their ZIP code and Link Up finds places between the two of you, with the travel time for each person.
+
+READY-MADE DATES
+Swipe through 10 ready-made dates built from the Detroit guide. Keep the ones you like, delete the rest, or have the coach change one.
+
+A DETROIT GUIDE IN YOUR POCKET
+More than 180 places checked against Apple Maps: Detroit icons, the riverfront, rooftops, the alleys, Greektown, Corktown, Mexicantown and live music.
+
+ON YOUR WRIST
+The Apple Watch app shows your next stop, the time and one-tap directions.
+
+GOOD TO KNOW
+- Places, routes and travel times come from Apple Maps. Forecasts come from the National Weather Service.
+- Prices are estimates. Hours, tickets and parking can change, so confirm before you go.
+- An optional setting checks facts with Google. You can turn it off in Settings.
+- Bars, clubs and other 21+ places stay hidden unless you turn them on in Settings.
+- Version 3.0 replaces the communication board from version 2.0.
+
+SUPPORT
+Questions or a problem with the app? Email courtney@praterapps.com and we'll help."""),
     dict(id=6800102822, slug="storeemail", name="StoreeMail", tagline="Your email, told as stories you can watch and hear.",
          cat="Productivity", accent="#7C4DFF", deep="#170F33", tint="#ECE4FF"),
     dict(id=6808848853, slug="ahem", name="Ahem.", tagline="Video messages in your own voice, for when a text isn't enough.",

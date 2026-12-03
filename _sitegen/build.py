@@ -204,7 +204,7 @@ FLAGSHIP = "yappp"
 ICON_TAP = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 11.2V5.5a1.75 1.75 0 0 1 3.5 0v4.6l4.3.9c1.3.3 2.2 1.5 2 2.8l-.7 5.1A2.5 2.5 0 0 1 15.6 21h-4.2c-.8 0-1.5-.4-2-1l-3.7-4.8a1.6 1.6 0 0 1 2.3-2.2L9 14.1z"/></svg>'
 ICON_PEOPLE = '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="8" cy="8" r="3.2"/><circle cx="16.5" cy="7.5" r="3.6"/><path d="M1.5 19c0-3.3 2.9-5.5 6.5-5.5 1.3 0 2.5.3 3.5.8-1.4 1.1-2.3 2.7-2.3 4.7z"/><path d="M9.5 19.5c0-3.6 3.1-6 7-6s7 2.4 7 6z"/></svg>'
 ICON_CHART = '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="11" width="5" height="9" rx="1.6"/><rect x="9.5" y="7.5" width="5" height="12.5" rx="1.6"/><rect x="16" y="4" width="5" height="16" rx="1.6"/></svg>'
-LANE = ["yappp", "aucommadate", "wis"]          # the communication lane, in order
+LANE = ["yappp", "wis"]          # the communication lane, in order
 
 
 def lane_card(app):
@@ -376,6 +376,8 @@ def support_links(app):
 
 def build_app(app):
     release_note = '<p class="kicker">Approved for distribution on iOS</p>' if app["slug"] in ("ahem", "honey-badger") else ""
+    if app["slug"] == "aucommadate":
+        release_note = '<p class="kicker">Version 3.0 is on its way to the App Store. The download today is still version 2.0.</p>'
     lk = LOOKUP[app["id"]]
     url = store_url(app)
     shots = app["shots"]
