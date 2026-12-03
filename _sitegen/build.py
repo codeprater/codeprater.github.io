@@ -377,7 +377,7 @@ def support_links(app):
 def build_app(app):
     release_note = '<p class="kicker">Approved for distribution on iOS</p>' if app["slug"] in ("ahem", "honey-badger") else ""
     if app["slug"] == "aucommadate":
-        release_note = '<p class="kicker">Version 3.0 is on its way to the App Store. The download today is still version 2.0.</p>'
+        release_note = '<p class="kicker">Version 3.0 is live on the App Store.</p>'
     lk = LOOKUP[app["id"]]
     url = store_url(app)
     shots = app["shots"]

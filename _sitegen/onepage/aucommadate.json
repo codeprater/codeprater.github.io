@@ -5,9 +5,10 @@
  "formattedPrice": "Free",
  "price": 0,
  "primaryGenreName": "Lifestyle",
- "contentAdvisoryRating": "18+",
- "version": "3.0 (coming soon)",
+ "contentAdvisoryRating": "17+",
+ "version": "3.0",
  "minimumOsVersion": "17.0",
  "averageUserRating": 0,
- "userRatingCount": 0
+ "userRatingCount": 0,
+ "fileSizeBytes": "15597568"
 }
