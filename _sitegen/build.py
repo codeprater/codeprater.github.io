@@ -138,7 +138,7 @@ def header(current=""):
 
 FOOTER = f"""<footer class="gf">
   <div class="wrap cols">
-    <div>© 2026 Prater Apps LLC · Macomb, Michigan</div>
+    <div>© 2026 Prater Apps LLC · Eastpointe, Michigan</div>
     <div class="links"><a href="/apps/">All apps</a><a href="/pluggedin/">PluggedIn</a><a href="/privacy.html">Privacy Policy</a>
       <a href="mailto:courtney@praterapps.com">courtney@praterapps.com</a>
       <a href="https://apps.apple.com/us/developer/courtney-prater/id1673042208">App Store</a>
@@ -245,7 +245,7 @@ def build_home():
     <div class="sec-head center"><h2 id="who">Built for everyone in the conversation</h2></div>
     <div class="three">
       <div class="panel who" style="--c:#4A9EFF"><span class="ic">{ICON_TAP}</span><h3>The person speaking</h3><p>Tap tiles to speak and build full sentences. Photo, video and emoji tiles, and the ASL sign for any word.</p></div>
-      <div class="panel who" style="--c:#3DD66B"><span class="ic">{ICON_PEOPLE}</span><h3>Families &amp; caregivers</h3><p>See what your person needs in real time, with urgent messages pinned to the top.</p></div>
+      <div class="panel who" style="--c:#3DD66B"><span class="ic">{ICON_PEOPLE}</span><h3>Families &amp; caregivers</h3><p>Requests and help alerts arrive on your phone, Apple Watch and soon your car, and you answer with one tap, your voice or a short video.</p></div>
       <div class="panel who" style="--c:#FF9F4A"><span class="ic">{ICON_CHART}</span><h3>Teachers &amp; SLPs</h3><p>Track vocabulary growth and export reports made for therapy sessions and IEP meetings.</p></div>
     </div>
   </section>
@@ -286,13 +286,14 @@ def build_home():
 
   <section class="sec wrap" aria-labelledby="release-news">
     <h2 id="release-news">Release news</h2>
+    <p><b>YAPPP 2.2</b> is in App Review for iPhone, iPad and Mac: new glass boards, a board for children under 3, an ASL board with your own sign videos, video replies from caregivers and help alerts. <b>YAPPP 2.3</b> is in testing, adding caregiver requests on the Lock Screen, Apple Watch and the CarPlay Dashboard. <a href="/apps/yappp/">See everything in YAPPP →</a></p>
     <p>Apple has approved <a href="/apps/honey-badger/">Honey Badger for iOS</a> and <a href="/apps/ahem/">Ahem.</a> for distribution.</p>
   </section>
   <section class="sec wrap" id="about" aria-labelledby="ab">
     <div class="about">
       <div class="panel">
         <h3 id="ab">About Prater Apps</h3>
-        <p>Prater Apps LLC is an independent studio in Macomb, Michigan, founded by Courtney Prater. Our focus is communication technology for nonspeaking and minimally verbal people and the people who support them.</p>
+        <p>Prater Apps LLC is an independent studio in Eastpointe, Michigan, founded by Courtney Prater. Our focus is communication technology for nonspeaking and minimally verbal people and the people who support them.</p>
         <p>Courtney has built and shipped {LIVE_COUNT} apps to the App Store as a solo founder, across iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay. YAPPP is where that work comes together.</p>
         <p><a href="/apps/">See every Prater Apps app →</a></p>
       </div>

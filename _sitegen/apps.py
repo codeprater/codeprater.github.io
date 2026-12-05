@@ -1,8 +1,59 @@
 # Prater Apps catalogue: one entry per App Store app, plus PluggedIn (coming soon).
 # accent = brand color, deep = dark hero color, tint = light card color, ink = text on accent.
+YAPPP_DESC = """YAPPP is a free AAC (augmentative and alternative communication) app for nonspeaking and minimally verbal people, and for the families, teachers and speech-language pathologists who support them. No accounts, no ads, no tracking, no in-app purchases.
+
+Talk with tiles
+• Tap a tile and YAPPP says it out loud. Build full sentences one tile at a time.
+• Glass tiles with characters that come alive when tapped, and 16 core phrases (Yes, No, I want, I feel…) on the first page
+• Photo, video and emoji tiles, and your own recorded voice on any tile
+• A new or edited tile goes straight to the top of the board
+• Two-panel layout on iPad and larger screens
+
+For the littlest talkers
+• A separate board for children under 3: six big tiles, a bounce, sparkle and haptic on every tap
+• A grown-up lock (hold to unlock, then Face ID or passcode), a play timer and a Guided Access guide
+
+ASL built in
+• An ASL board where sign-language video tiles play on their own
+• Record or pick a short video of someone signing and turn it into a tile
+• Hot and Cold sign tiles come with every install
+• Step-by-step guides for each sign, and a Sign Match game
+
+Photos that just work
+• Take or pick a photo and YAPPP suggests the word for you, on your device
+• Faces are found and centered automatically, so a photo of Dad becomes a Dad tile in one tap
+
+Caregivers, in real time
+• Tap a tile, then a caregiver's face, to send it to their phone, even when YAPPP is closed on their end
+• Caregivers answer with a quick reply, a voice clip or a short video, played right on the tile
+• Help alerts reach every caregiver at once and keep going until someone taps I'm coming
+• Link more than one device to the same board
+
+Everywhere you are
+• iPhone, iPad and Mac
+• Apple Watch, worn by the person speaking (mini board, Help, hear replies) or by a caregiver (requests, quick replies, help alarm)
+• Widgets: Speak Tiles, Caregiver Feed, Today for StandBy, Lock Screen, and a Help button in Control Center
+• iCloud sync across your devices
+• Switch the whole app to another language, and set a language for each tile
+
+New in 2.3 (coming soon)
+• A caregiver Live Activity: the request and an On my way or I'm coming button on the Lock Screen and Dynamic Island
+• The same request in the Apple Watch Smart Stack and on the CarPlay Dashboard (iOS 26), so caregivers on the road see it at a glance
+• A small Caregiver Feed widget
+
+Apple TV (coming soon)
+• Mirror mode with camera effects, controlled from a caregiver's iPhone, and games to play solo or with other YAPPP devices nearby
+
+For schools and SLPs
+• School mode works fully offline: nothing leaves the device
+• Usage reports and vocabulary growth, with data export for therapy sessions and IEP meetings
+
+YAPPP is free, and every person deserves a voice."""
+
 APPS = [
-    dict(id=6759991282, slug="yappp", name="YAPPP", full="YAPPP - AAC", tagline="Accessible speech tiles for everyday communication.",
-         cat="Communication", accent="#8B5CF6", deep="#1A1238", tint="#EDE4FF", featured=1),
+    dict(id=6759991282, slug="yappp", name="YAPPP", full="YAPPP: AAC Talk & Sign", show_store_name=True,
+         tagline="Tap a tile and YAPPP speaks. AAC and ASL for nonspeaking people and everyone who supports them.",
+         cat="Communication", accent="#8B5CF6", deep="#1A1238", tint="#EDE4FF", featured=1, desc=YAPPP_DESC),
     dict(id=6758161277, slug="passee", name="PASSEE", tagline="Greeting cards that move. Turn your photos into beautiful postcards.",
          cat="Social", accent="#E8734A", deep="#13202B", tint="#FFE9DD", featured=2),
     dict(id=6801964305, slug="hawt-potato", name="Hawt Potato", full="HAWT POTATO", tagline="A fast, fun hot-potato party game.",
