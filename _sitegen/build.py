@@ -287,7 +287,7 @@ def build_home():
 
   <section class="sec wrap" aria-labelledby="release-news">
     <h2 id="release-news">Release news</h2>
-    <p><b>YAPPP 2.2</b> is in App Review for iPhone, iPad and Mac: new glass boards, a board for children under 3, an ASL board with your own sign videos, video replies from caregivers and help alerts. <b>YAPPP 2.3</b> is in testing, adding caregiver requests on the Lock Screen, Apple Watch and the CarPlay Dashboard. <a href="/apps/yappp/">See everything in YAPPP →</a></p>
+    <p><b>YAPPP 2.2</b> is on the App Store for iPhone and iPad, and YAPPP for Apple TV is approved: new glass boards, a board for children under 3, an ASL board with your own sign videos, video replies from caregivers and help alerts. The Mac app is in App Review. <b>YAPPP 2.3</b> is in testing, adding CarPlay and caregiver requests on the Lock Screen and Apple Watch. <a href="/apps/yappp/">See everything in YAPPP →</a></p>
     <p>Apple has approved <a href="/apps/honey-badger/">Honey Badger for iOS</a> and <a href="/apps/ahem/">Ahem.</a> for distribution.</p>
   </section>
   <section class="sec wrap" id="about" aria-labelledby="ab">

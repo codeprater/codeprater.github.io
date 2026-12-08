@@ -20,9 +20,9 @@ WORKFLOW = [
 PLATFORMS = [
     ("iPhone", "The full board, sized for every iPhone.", "On the App Store"),
     ("iPad", "Bigger tiles and a two-panel layout.", "On the App Store"),
-    ("Mac", "The same board and caregiver tools on your Mac.", "In the next update"),
-    ("Apple Watch", "Worn by the speaker (mini board, Help, hear replies) or by a caregiver (requests, quick replies, help alarm).", "In the next update"),
-    ("Apple TV", "Mirror mode with camera effects, plus games to play solo or with YAPPP devices nearby.", "Coming soon"),
+    ("Mac", "The same board and caregiver tools on your Mac.", "In App Review"),
+    ("Apple Watch", "Worn by the speaker (mini board, Help, hear replies) or by a caregiver (requests, quick replies, help alarm).", "On the App Store"),
+    ("Apple TV", "Mirror mode with camera effects, plus games to play solo or with YAPPP devices nearby.", "Approved for Apple TV"),
     ("CarPlay", "Talk tiles, Send and Replies tabs, and Help alerts on the car screen.", "Coming in 2.3"),
 ]
 
