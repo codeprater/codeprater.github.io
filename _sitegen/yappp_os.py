@@ -43,6 +43,8 @@ APPLE = [
      "<b>Speak Tiles</b> (pick your own tiles), <b>Caregiver Feed</b>, <b>Today</b> for StandBy, and an <b>Open Board</b> button for the Lock Screen."),
     ("Control Center",
      "A <b>Help</b> button that says “I need help” and alerts your caregivers, and a button that opens your board."),
+    ("iMessage app",
+     "Coming in 2.3: open YAPPP in any iMessage chat and tap a tile. It goes in as a picture card with a short spoken clip, so everyone can hear it, even without YAPPP."),
     ("Messages-style notifications",
      "Requests arrive like a text. Caregivers answer from the notification with On my way, Record Reply, or I'm coming for help alerts."),
     ("Live Activities",
