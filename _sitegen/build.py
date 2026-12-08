@@ -5,13 +5,14 @@ from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(__file__))
 from apps import APPS, PLUGGEDIN, SOON, WATCH, TV
+import yappp_os
 
 SRC = os.environ.get("ASSETS_IN", "/home/claude/assets-in")
 OUT = os.path.dirname(os.path.abspath(os.path.dirname(__file__)))
 GEN = os.path.dirname(__file__)
 LOOKUP = ({r["trackId"]: r for r in json.load(open(f"{SRC}/lookup.json"))["results"] if r.get("wrapperType") == "software"}
           if os.path.exists(f"{SRC}/lookup.json") else {})   # only the full build needs App Store data
-V = 6   # cache-buster for site.css / site.js
+V = 7   # cache-buster for site.css / site.js
 E = html.escape
 LIVE_COUNT = len(APPS)
 
@@ -414,7 +415,7 @@ def build_app(app):
   <div class="wrap bar">
     <a class="nm" href="#top"><img src="icon.jpg" alt="">{E(app['name'])}</a>
     <nav class="links" aria-label="{E(app['name'])}">
-      <a href="#top">Overview</a>{'<a href="#screens">Screenshots</a>' if shots else ''}<a href="#about-app">Features</a><a href="#info">Information</a><a href="#support-app">Support</a>
+      <a href="#top">Overview</a>{'<a href="#talk">How it works</a><a href="#platforms">Platforms</a><a href="#settings-guide">Settings</a>' if app['slug'] == 'yappp' else ''}{'<a href="#screens">Screenshots</a>' if shots else ''}<a href="#about-app">Features</a><a href="#info">Information</a><a href="#support-app">Support</a>
     </nav>
     <a class="get" href="{url}" target="_blank" rel="noopener">{'Get' if lk.get('price', 0) == 0 else E(lk.get('formattedPrice', 'Get'))}</a>
   </div>
@@ -434,6 +435,7 @@ def build_app(app):
       {visual}
     </div>
   </section>
+  {yappp_os.sections() if app['slug'] == 'yappp' else ''}
   {gallery}
   <section class="asec wrap" id="about-app" aria-labelledby="ft">
     <h2 id="ft">About {E(app['name'])}</h2>
@@ -761,6 +763,10 @@ if __name__ == "__main__":
         app = by_slug(sys.argv[2])
         LOOKUP[app["id"]] = json.load(open(f"{GEN}/onepage/{app['slug']}.json"))
         app["shots"] = [(u, bool(app.get("shots_land"))) for u in app.get("shot_urls", [])]
+        d = f"{OUT}/assets/apps/{app['slug']}"
+        if not app["shots"] and os.path.isdir(d):      # screenshots kept in the repo
+            app["shots"] = [(f, Image.open(f"{d}/{f}").width > Image.open(f"{d}/{f}").height)
+                            for f in sorted(os.listdir(d)) if re.fullmatch(r"shot\d+\.jpg", f)]
         for a in APPS:
             a.setdefault("shots", [])
         listing = open(f"{OUT}/apps/index.html").read()      # prices for the "More from Prater Apps" tiles
