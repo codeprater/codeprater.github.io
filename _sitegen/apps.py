@@ -50,10 +50,51 @@ For schools and SLPs
 
 YAPPP is free, and every person deserves a voice."""
 
+PRATER_DESC = """Prater turns your real home into the game board. Your iPhone sees the room in AR, and the whole family plays together on the Apple devices you already own.
+
+GAMES
+• Egg Hunt: find eggs hidden around your real home, on your own or as a race
+• Invasion, Hide & Seek, Tag and Duck Duck Goose, played in your own rooms
+• Sound and motion games, plus a practice arena to learn the moves
+
+PLAY ACROSS YOUR DEVICES
+• Apple Watch: play from your wrist
+• Apple TV: a live scoreboard so the whole room can follow the game
+• Prater Studio on Mac: watch every camera and follow the match
+
+FAIR AND PRIVATE
+• Coins you earn in the game are for fun only. No real money.
+• No ads, no accounts, and no data collected
+• Game Center for friends and leaderboards
+
+COMING IN THE NEXT UPDATE
+• Egg Hunt in the dark: a flashlight switch, glowing eggs, and a home map so eggs never land in the same spots twice
+• Tap an egg to grab it, or scoop your wrist with Apple Watch, with hot and cold taps as you get close
+• Lift quests: lift something real, like the book on the table, and an egg pops out from under it
+• Egg sounds in AirPods, and nod or shake your head to repeat or skip a quest
+• Watch a game live on another iPhone or iPad, Handoff between devices, and a Settings page with a clear screen mode
+
+Questions or a problem with the app? Email courtney@praterapps.com and we'll help."""
+
 APPS = [
     dict(id=6759991282, slug="yappp", name="YAPPP", full="YAPPP: AAC Talk & Sign", show_store_name=True,
          tagline="Tap a tile and YAPPP speaks. AAC and ASL for nonspeaking people and everyone who supports them.",
-         cat="Communication", accent="#8B5CF6", deep="#1A1238", tint="#EDE4FF", featured=1, desc=YAPPP_DESC),
+         cat="Communication", accent="#8B5CF6", deep="#1A1238", tint="#EDE4FF", featured=1, desc=YAPPP_DESC,
+         shot_urls=["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/4b/20/da4b20b9-b1e1-c15f-a5c7-1fc0d753aeb3/p1_iphone.jpg/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/71/c0/b871c009-429d-6d69-c14b-021503c35608/p2_iphone.jpg/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/7a/02/e57a028c-4a10-30b9-675b-00a47f4383e8/p3_iphone.jpg/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/b7/67/c5b76710-65cb-67d3-6c8a-79db22f95a1b/p4_iphone.jpg/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/d9/bf/8dd9bf27-a482-ce5c-2734-2e9ff8d65e99/p5_iphone.jpg/600x1300bb.jpg"]),
+    # Live on the App Store (iOS) since Dec 2026. Icon is local; screenshots load from the App Store.
+    dict(id=6811483796, slug="prater", name="Prater", tagline="Family AR games that turn your home into the playground.",
+         cat="Games", accent="#1CC8E6", deep="#0C101C", tint="#DFF7FC", desc=PRATER_DESC,
+         shot_urls=["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/e7/3e/9ee73e1b-0620-89d7-d831-28ae458ddf51/iphone63_1.png/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/61/a5/1b61a55b-1e2c-26b9-fb56-5036e5e587a9/iphone63_2.png/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/29/d3/a929d3ed-2036-1d09-5d0a-553afa17bb6a/iphone63_3.png/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/5a/a5/055aa561-592b-eefa-eb51-ca6fea6b9aa3/iphone63_4.png/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/c2/43/bdc2437b-357e-8f26-283a-6bada0dc49bb/iphone63_5.png/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/8a/d4/3f8ad43c-cf28-37ca-3d8a-5226f2875c5b/iphone63_6.png/600x1300bb.jpg",
+                    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/07/3b/a0073b8d-c410-5037-d0f2-6168be8c9d88/iphone63_7.png/600x1300bb.jpg"]),
     dict(id=6758161277, slug="passee", name="PASSEE", tagline="Greeting cards that move. Turn your photos into beautiful postcards.",
          cat="Social", accent="#E8734A", deep="#13202B", tint="#FFE9DD", featured=2),
     dict(id=6801964305, slug="hawt-potato", name="Hawt Potato", full="HAWT POTATO", tagline="A fast, fun hot-potato party game.",
@@ -219,36 +260,6 @@ SOON = [
              ]),
              ("Status", "Doozer is in development for iPhone."),
          ]),
-    dict(slug="prater", name="Prater", tagline="Family AR games that turn your home into the playground.",
-         cat="Games", accent="#1CC8E6", deep="#0C101C", tint="#DFF7FC", soon=True,
-         platforms=["iPhone", "iPad", "Apple Watch", "Mac", "Apple TV"],
-         about=[
-             ("", "Prater turns the Apple devices your family already owns into one game at home. Your iPhone sees the room in AR, your Apple Watch taps your wrist, your headphones tell you where to look, and an Apple TV or Mac shows everyone the game live."),
-             ("The first games", [
-                 "Egg Hunt: find glowing eggs hidden around your real home, on your own or as a race",
-                 "Hide & Seek: hide in your real house while the seeker hunts for you in AR",
-             ]),
-             ("New in Egg Hunt", [
-                 "Play in the dark: a flashlight switch, eggs that glow, and a quick flash that helps your phone find its place",
-                 "Prater remembers your home, so a game can start in a dim room and eggs never land in the same spots twice",
-                 "Walk up to an egg and tap it to grab it",
-                 "Lift quests: Prater asks you to lift something real, like the book on the table to your left, and an egg pops out from under it",
-                 "A Settings page with a switch for every feature, including a clear screen mode",
-             ]),
-             ("With Apple Watch and headphones", [
-                 "Scoop your wrist or double-tap to grab an egg",
-                 "Hot and cold taps on your wrist, plus taps that say the egg is to your left or right",
-                 "The nearest egg hums from where it is, best with AirPods",
-                 "With AirPods, nod to hear a quest again or shake your head to skip it",
-             ]),
-             ("Watch together", [
-                 "Family can watch your game live on their own iPhone or iPad, or on Apple TV",
-                 "Pass a game to your iPad or Mac with Handoff",
-                 "Prater Studio for Mac shows every camera, records the match and makes highlight reels",
-             ]),
-             ("Private by design", "No accounts and no ads. Cameras only go to screens in your home, unless every player agrees to stream, and your home map stays on your iPhone."),
-             ("Status", "Prater is in development for iPhone, iPad, Apple Watch, Mac and Apple TV."),
-         ]),
     dict(slug="heroles", name="HEROLES", tagline="Race the clock through the maze. Heroes against villains.",
          cat="Games", accent="#E5383B", deep="#0B1B3A", tint="#FFE2E2", soon=True, platforms=["iPhone"],
          about=[
@@ -270,7 +281,7 @@ WATCH = [
     dict(slug="yappp", live=True, note="Speech tiles for everyday communication, on Apple Watch as well as iPhone, iPad, Mac and CarPlay."),
     dict(slug="truss", live=True, note="Push-to-talk, the time clock and fall detection, right from the wrist."),
     dict(slug="passee", live=True, note="Moving greeting cards on iPhone, iPad and Apple Watch, kept in sync with iCloud."),
-    dict(slug="prater", live=False, note="Built around the Watch: scoop your wrist to grab eggs, and feel hot and cold taps as you get close."),
+    dict(slug="prater", live=True, note="Family AR games at home, with an Apple Watch app. Wrist scoops and hot and cold taps are coming in the next update."),
 ]
 TV = [
     dict(slug="hawt-potato", live=True, note="The party game has an Apple TV app, so the whole room can play along."),

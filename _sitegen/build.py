@@ -157,6 +157,11 @@ def icon_src(app):
     return app.get("icon_url") or f"/assets/apps/{app['slug']}/icon.jpg"
 
 
+def shot_src(app, s):
+    """A screenshot's src: App Store URLs and absolute paths as they are, local file names under the app's assets."""
+    return s if s.startswith(("http", "/")) else f"/assets/apps/{app['slug']}/{s}"
+
+
 def store_button(url, big=True):
     return (f'<a class="store" href="{url}" target="_blank" rel="noopener">{APPLE}'
             f'<span><small>Download on the</small><b>App Store</b></span></a>')
@@ -174,9 +179,9 @@ def store_url(app):
 def featured_card(app):
     shots = app["shots"][:2]
     if shots and shots[0][1]:
-        imgs = f'<img class="land" src="/assets/apps/{app["slug"]}/{shots[0][0]}" alt="" loading="lazy">'
+        imgs = f'<img class="land" src="{shot_src(app, shots[0][0])}" alt="" loading="lazy">'
     else:
-        imgs = "".join(f'<img src="/assets/apps/{app["slug"]}/{s}" alt="" loading="lazy">' for s, _ in shots)
+        imgs = "".join(f'<img src="{shot_src(app, s)}" alt="" loading="lazy">' for s, _ in shots)
     return f"""<a class="fcard" href="{app_url(app)}" style="{theme(app)}">
   <div class="txt">
     <div class="ttl"><img src="{icon_src(app)}" alt=""><h3>{E(app['name'])}</h3></div>
@@ -221,8 +226,8 @@ def build_home():
     """One product, one audience: AAC and communication tools. The full catalog lives at /apps/."""
     flag = by_slug(FLAGSHIP)
     land = [s for s, l in flag["shots"] if l]
-    shots = (f'<img class="land" src="/assets/apps/{flag["slug"]}/{land[0]}" alt="YAPPP on iPad">' if land else
-             "".join(f'<img src="/assets/apps/{flag["slug"]}/{flag["shots"][i][0]}" alt="YAPPP screenshot" loading="lazy">'
+    shots = (f'<img class="land" src="{shot_src(flag, land[0])}" alt="YAPPP on iPad">' if land else
+             "".join(f'<img src="{shot_src(flag, flag["shots"][i][0])}" alt="YAPPP screenshot" loading="lazy">'
                      for i in (1, 0, 4) if i < len(flag["shots"])))   # caregivers · board · progress
     lane = [by_slug(s) for s in LANE[1:]]
     page = head("Prater Apps — AAC and communication apps for nonspeaking people",
@@ -729,7 +734,7 @@ def build_home_only():
     """Rebuilds the homepage and the header nav on every generated page from the assets already in
     the repo (no App Store download needed). Set ASSETS_IN to a folder with lookup.json for prices/links."""
     for app in APPS:
-        if app.get("icon_url"):
+        if app.get("icon_url") or app.get("shot_urls"):
             app["shots"] = [(u, bool(app.get("shots_land"))) for u in app.get("shot_urls", [])]
             continue
         d = f"{OUT}/assets/apps/{app['slug']}"
