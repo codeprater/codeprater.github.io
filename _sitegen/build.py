@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(os.path.dirname(__file__)))
 GEN = os.path.dirname(__file__)
 LOOKUP = ({r["trackId"]: r for r in json.load(open(f"{SRC}/lookup.json"))["results"] if r.get("wrapperType") == "software"}
           if os.path.exists(f"{SRC}/lookup.json") else {})   # only the full build needs App Store data
-V = 7   # cache-buster for site.css / site.js
+V = 8   # cache-buster for site.css / site.js
 E = html.escape
 LIVE_COUNT = len(APPS)
 
