@@ -80,6 +80,7 @@ APPS = [
     dict(id=6759991282, slug="yappp", name="YAPPP", full="YAPPP: AAC Talk & Sign", show_store_name=True,
          tagline="Tap a tile and YAPPP speaks. AAC and ASL for nonspeaking people and everyone who supports them.",
          cat="Communication", accent="#8B5CF6", deep="#1A1238", tint="#EDE4FF", featured=1, desc=YAPPP_DESC,
+         icon_url="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/4f/05/234f054e-0b58-a808-df83-ce9978d95d11/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
          shot_urls=["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/4b/20/da4b20b9-b1e1-c15f-a5c7-1fc0d753aeb3/p1_iphone.jpg/600x1300bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/71/c0/b871c009-429d-6d69-c14b-021503c35608/p2_iphone.jpg/600x1300bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/7a/02/e57a028c-4a10-30b9-675b-00a47f4383e8/p3_iphone.jpg/600x1300bb.jpg",
