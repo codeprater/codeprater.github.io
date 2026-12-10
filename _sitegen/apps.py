@@ -220,7 +220,7 @@ SOON = [
              ("Status", "Doozer is in development for iPhone."),
          ]),
     dict(slug="prater", name="Prater", tagline="Family AR games that turn your home into the playground.",
-         cat="Games", accent="#FF4F6D", deep="#1A0B1F", tint="#FFE1E7", soon=True,
+         cat="Games", accent="#1CC8E6", deep="#0C101C", tint="#DFF7FC", soon=True,
          platforms=["iPhone", "iPad", "Apple Watch", "Mac", "Apple TV"],
          about=[
              ("", "Prater turns the Apple devices your family already owns into one game at home. Your iPhone sees the room in AR, your Apple Watch taps your wrist, your headphones tell you where to look, and an Apple TV or Mac shows everyone the game live."),
