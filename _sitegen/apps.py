@@ -139,8 +139,11 @@ Questions or a problem with the app? Email courtney@praterapps.com and we'll hel
          cat="Communication", accent="#4A6CF7", deep="#141933", tint="#E2E8FF"),
     dict(id=6761792393, slug="who-is-talking", name="WHO IS TALKING2?", tagline="See the shape of a conversation, not just the words.",
          cat="Communication", accent="#A43CC4", deep="#24103A", tint="#F3E3FA"),
-    dict(id=6762071288, slug="checkfineprint", name="CHECKFINEPRINT", tagline="Read contracts and long forms before you sign.",
-         cat="Productivity", accent="#2F5BD8", deep="#0F1C45", tint="#E1E9FF"),
+    # Version 1.1 (Dec 10 2026): icon and screenshots load from the App Store.
+    dict(id=6762071288, slug="checkfineprint", name="CHECKFINEPRINT", tagline="Know what’s on the page before you sign, pay or respond.",
+         cat="Productivity", accent="#2F5BD8", deep="#0F1C45", tint="#E1E9FF",
+         icon_url="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/58/75/fa587542-cd00-c927-d9f4-8f5855d05994/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+         shot_urls=["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/1a/3f/791a3f85-3b5e-1fd3-b188-7a4491f9f7ce/01-Home.jpg/600x1300bb.jpg", "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/04/84/a70484a6-ead6-9a06-222e-7804e3a61ebd/02-Import-Contract.jpg/600x1300bb.jpg", "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/29/ce/0029ce2c-3a2a-f3dd-62a9-571cbcb16720/03-Findings.jpg/600x1300bb.jpg"]),
     dict(id=6829661621, slug="checktheshelf", name="CHECKTHESHELF", tagline="Before you buy it, check it. Recalls and date codes in a scan.",
          cat="Productivity", accent="#E3263A", deep="#14224F", tint="#FFE3E6"),
     dict(id=6826647627, slug="truss", name="TRUSS", full="TRUSS: Crew Push to Talk", tagline="Crew push-to-talk that runs the whole production day.",
