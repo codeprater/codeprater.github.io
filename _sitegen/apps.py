@@ -246,7 +246,7 @@ SOON = [
                  "Pass a game to your iPad or Mac with Handoff",
                  "Prater Studio for Mac shows every camera, records the match and makes highlight reels",
              ]),
-             ("Private by design", "No accounts and no ads. Cameras only go to screens in your home, and your home map stays on your iPhone."),
+             ("Private by design", "No accounts and no ads. Cameras only go to screens in your home, unless every player agrees to stream, and your home map stays on your iPhone."),
              ("Status", "Prater is in development for iPhone, iPad, Apple Watch, Mac and Apple TV."),
          ]),
     dict(slug="heroles", name="HEROLES", tagline="Race the clock through the maze. Heroes against villains.",
