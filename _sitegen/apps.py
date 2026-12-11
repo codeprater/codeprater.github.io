@@ -73,6 +73,11 @@ COMING IN THE NEXT UPDATE
 • Lift quests: lift something real, like the book on the table, and an egg pops out from under it
 • Egg sounds in AirPods, and nod or shake your head to repeat or skip a quest
 • Watch a game live on another iPhone or iPad, Handoff between devices, and a Settings page with a clear screen mode
+• Room codes: players type the host's 4-digit code (or scan its QR code) to join, and nearby devices without it are kept out
+• Apple TVs, Macs and other iPhones or iPads only show a game after the host taps Allow
+• Camera sharing and watching from another iPhone or iPad start off until you turn them on
+• Prater Studio on Mac only records games if you turn recording on, and deletes old recordings after the number of days you choose
+• Delete all Prater data in Settings, and your home map stays on your phone, out of iCloud and computer backups
 
 Questions or a problem with the app? Email courtney@praterapps.com and we'll help."""
 
