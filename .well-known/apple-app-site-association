@@ -6,6 +6,12 @@
         "components": [
           { "/": "/ahem/a/*", "comment": "An AHEM someone sent" }
         ]
+      },
+      {
+        "appIDs": ["N73XW3H4MX.CPrater.Prater"],
+        "components": [
+          { "/": "/join/*", "comment": "Join a Prater game: /join/?game=hideAndSeek#4821 (room code after #, never sent to the server)" }
+        ]
       }
     ]
   },

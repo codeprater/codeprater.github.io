@@ -470,6 +470,9 @@ def build_app(app):
     d = f"{OUT}/apps/{app['slug']}"
     os.makedirs(d, exist_ok=True)
     open(f"{d}/index.html", "w").write(page)
+    if app["slug"] == "prater":       # flagship page: see prater_page.py
+        import prater_page
+        prater_page.build()
 
 
 # ---------- coming soon, Apple Watch and Apple TV ----------
