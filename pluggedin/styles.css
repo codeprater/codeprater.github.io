@@ -250,3 +250,17 @@ body::before { background: transparent; }
 .mark { background: none; padding: 0; overflow: hidden; }
 .mark img { width: 32px; height: 32px; border-radius: 9px; display: block; }
 .nav a.pa { opacity: .7; }
+
+/* See it in action, story strip, explainer */
+.watch { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 32px; align-items: center; margin: 8px 0 40px; }
+.watch-copy h2, .story h2, .explainer h2 { font-family: var(--font-display); font-stretch: 118%; font-weight: 900; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.02; margin: 6px 0 14px; }
+.watch-promo { width: 100%; max-width: 360px; justify-self: center; aspect-ratio: 9 / 16; height: auto; border-radius: 22px; border: 3px solid var(--volt); background: #111; }
+.story, .explainer { margin: 48px 0; }
+.story-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.story-grid img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); display: block; }
+.story-grid img:first-child { grid-column: 1 / -1; }
+.explainer video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--radius); background: #111; }
+@media (max-width: 860px) {
+  .watch { grid-template-columns: minmax(0, 1fr); }
+  .story-grid { grid-template-columns: minmax(0, 1fr); }
+}

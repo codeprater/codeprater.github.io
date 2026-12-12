@@ -232,7 +232,7 @@ Pause or cancel the Crew Plan in Settings at any time. Cleanee runs at supported
 
 PLUGGEDIN = dict(slug="pluggedin", name="PluggedIn", tagline="Hire local help or earn on your schedule. Every job verified.",
                  cat="Productivity", accent="#FFD60A", deep="#111111", tint="#FFF4BF", url="/pluggedin/", live_label="Now on the App Store",
-                 store_url="https://apps.apple.com/us/search?term=PluggedIn%3A%20Hire%20%26%20Earn")  # swap for https://apps.apple.com/us/app/id<ID> once known
+                 store_url="https://apps.apple.com/us/app/pluggedin-hire-earn/id6827622466")
 
 # Coming-soon apps (not on the App Store yet). Each gets a page at /apps/<slug>/.
 # about = list of (heading, paragraph or list of bullets). platforms = where it will run.
