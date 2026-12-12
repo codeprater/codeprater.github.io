@@ -1,4 +1,4 @@
-# Prater Apps catalogue: one entry per App Store app, plus PluggedIn (coming soon).
+# Prater Apps catalogue: one entry per App Store app, plus PluggedIn (live Dec 12 2026, own hand-written site).
 # accent = brand color, deep = dark hero color, tint = light card color, ink = text on accent.
 YAPPP_DESC = """YAPPP is a free AAC (augmentative and alternative communication) app for nonspeaking and minimally verbal people, and for the families, teachers and speech-language pathologists who support them. No accounts, no ads, no tracking, no in-app purchases.
 
@@ -231,7 +231,8 @@ Pause or cancel the Crew Plan in Settings at any time. Cleanee runs at supported
 ]
 
 PLUGGEDIN = dict(slug="pluggedin", name="PluggedIn", tagline="Hire local help or earn on your schedule. Every job verified.",
-                 cat="Productivity", accent="#FFD60A", deep="#111111", tint="#FFF4BF", url="/pluggedin/", soon=True)
+                 cat="Productivity", accent="#FFD60A", deep="#111111", tint="#FFF4BF", url="/pluggedin/", live_label="Now on the App Store",
+                 store_url="https://apps.apple.com/us/search?term=PluggedIn%3A%20Hire%20%26%20Earn")  # swap for https://apps.apple.com/us/app/id<ID> once known
 
 # Coming-soon apps (not on the App Store yet). Each gets a page at /apps/<slug>/.
 # about = list of (heading, paragraph or list of bullets). platforms = where it will run.

@@ -194,8 +194,8 @@ def featured_card(app):
 
 def tile(app):
     lk = LOOKUP.get(app.get("id"), {})
-    price = "Coming soon" if app.get("soon") else (lk.get("formattedPrice") or "")
-    badge = '<span class="badge">Soon</span>' if app.get("soon") else ""
+    price = "Coming soon" if app.get("soon") else (lk.get("formattedPrice") or app.get("live_label", ""))
+    badge = '<span class="badge">Soon</span>' if app.get("soon") else ('<span class="badge">New</span>' if app.get("live_label") else "")
     return f"""<a class="tile" href="{app_url(app)}" style="{theme(app)}" data-cat="{E(app['cat'])}" data-name="{E((app['name'] + ' ' + app.get('full', '') + ' ' + app['tagline']).lower())}">
   <img src="{icon_src(app)}" alt="" loading="lazy">
   <div><b>{E(app['name'])}{badge}</b><span>{E(app['tagline'])}</span><div class="meta">{E(app['cat'])} · {E(price)}</div></div>
@@ -532,7 +532,7 @@ def extra_sections():
   <section class="sec wrap" id="soon" aria-labelledby="cs">
     <div class="sec-head"><h2 id="cs">Coming soon</h2><a href="mailto:courtney@praterapps.com?subject=Tell%20me%20about%20new%20Prater%20Apps">Get launch news →</a></div>
     <p class="lede">What we're building now. Each one has its own page, and you can ask to be told the day it launches.</p>
-    <div class="soon">{''.join(soon_card(a) for a in SOON + [PLUGGEDIN])}</div>
+    <div class="soon">{''.join(soon_card(a) for a in SOON)}</div>
   </section>
   <!--/extra-->"""
 
@@ -548,7 +548,7 @@ def build_soon(app):
     notify = f'mailto:courtney@praterapps.com?subject=Tell%20me%20when%20{E(name)}%20launches'
     info = [("Developer", "Prater Apps LLC"), ("Category", app["cat"]), ("Status", "In development"), ("Platforms", ", ".join(plats))]
     info_html = "".join(f"<dt>{E(k)}</dt><dd>{E(v)}</dd>" for k, v in info)
-    more = [a for a in SOON if a["slug"] != app["slug"]] + [PLUGGEDIN]
+    more = [a for a in SOON if a["slug"] != app["slug"]]
     page = head(f"{name} — Coming soon from Prater Apps", app["tagline"], f'/apps/{app["slug"]}/',
                 f'<meta property="og:image" content="https://praterapps.com/assets/apps/{app["slug"]}/icon.jpg">')
     page = page.replace('<meta name="theme-color" content="#FBF3E6">', f'<meta name="theme-color" content="{app["deep"]}">')
