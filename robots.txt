@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://praterapps.com/sitemap.xml
