@@ -70,7 +70,7 @@ NEXT_UPDATE = [
 ]
 
 ROADMAP = [
-    ("Prater Studio for Mac", "Record games and make highlight reels. Recording stays off until you turn it on.", DEV),
+    ("Prater Studio for Mac", "Host from your Mac, record games, make highlight reels and put the scoreboard on any browser at home.", DEV),
     ("Prater Home", "Game lighting with Apple Home lights you choose, like a blue glow for Freeze Tag.", PLAN),
     ("Prater Find", "Help finding your own family's devices around the house, where Apple's hardware supports it.", PLAN),
     ("Prater Away", "Varied Apple Home lighting schedules while you're out, with one button to stop everything.", PLAN),
@@ -85,6 +85,14 @@ ICONS = {   # simple line drawings, 24x24, currentColor
     "tv": '<rect x="2.5" y="4" width="19" height="12.5" rx="1.6"/><path d="M8 20.5h8"/>',
     "homepod": '<path d="M6 8c0-3 2.7-4.5 6-4.5S18 5 18 8v9c0 2.5-2.7 3.5-6 3.5S6 19.5 6 17z"/><ellipse cx="12" cy="5.6" rx="3" ry="1"/>',
 }
+
+
+ROAD_LINKS = {"Prater Studio for Mac": "/apps/prater/studio/"}
+
+
+def link_to(name):
+    url = ROAD_LINKS.get(name)
+    return f'<a href="{url}" style="color:#fff">{E(name)} ›</a>' if url else E(name)
 
 
 def tag(status):
@@ -205,7 +213,7 @@ def main_html(qr):
     devices = "".join(f'<div class="dev">{icon(ic)}<h3>{E(n)}</h3><p>{E(d)}</p>{tag(s)}</div>' for n, d, s, ic in DEVICES)
     games = "".join(f'<article class="game">{tag(s)}<h3>{E(n)}</h3><p>{E(d)}</p></article>' for n, d, s in GAMES)
     nxt = "".join(f"<li>{E(t)}</li>" for t in NEXT_UPDATE)
-    road = "".join(f"<li><b>{E(n)} {tag(s)}</b>{E(d)}</li>" for n, d, s in ROADMAP)
+    road = "".join(f"<li><b>{link_to(n)} {tag(s)}</b>{E(d)}</li>" for n, d, s in ROADMAP)
     shots = "".join(phone(i) for i in range(len(SHOTS)))
     legend = "".join(tag(s) for s in (NOW, NEXT, DEV, PLAN))
     return f"""<main id="main" class="pr">
@@ -316,6 +324,7 @@ def build():
     open(PAGE, "w").write(page)
     print("prater page:", PAGE)
     build_join(page)
+    build_studio(page)
 
 
 # ---------- praterapps.com/join/ : the link a Prater host's QR code points to ----------
@@ -388,6 +397,100 @@ def build_join(prater_page):
     os.makedirs(f"{OUT}/join", exist_ok=True)
     open(f"{OUT}/join/index.html", "w").write(page)
     print("join page:", f"{OUT}/join/index.html")
+
+
+
+# ---------- praterapps.com/apps/prater/studio/ : Prater Studio for Mac (in development) ----------
+STUDIO_FEATURES = [
+    ("Host from your Mac", "Your Mac runs Hide & Seek: it counts out loud, keeps the clock and shows the room code and QR code to join."),
+    ("Live board", "Follow every player and the clock on a big screen while the game runs."),
+    ("Scoreboard on any browser", "Turn it on and Studio shows a link and QR code. Any browser on your Wi-Fi can open the clock and scores: a Chromebook, a smart TV, Grandma's laptop. It shows names and scores only, never where anyone is hiding."),
+    ("Replays and highlights", "Studio records the game only if you turn recording on, then turns it into replays and highlight reels you can export."),
+    ("Player stats, achievements and tournaments", "Wins, points, finds and best rounds for everyone in the family, game after game."),
+    ("Your data stays home", "Studio talks to the phones over your Wi-Fi. Old recordings delete themselves after the number of days you choose."),
+]
+
+STUDIO_MAIN = """<main id="main" class="pr">
+  <section class="pr-hero" id="top">
+    <div class="wrap" style="grid-template-columns:1fr">
+      <div>
+        <img class="appicon" src="/assets/apps/prater/icon.jpg" alt="Prater app icon" width="96" height="96">
+        <p class="eyebrow">Prater Studio for Mac · __DEV__</p>
+        <h1>Prater Studio<span>The game master's station for family game night.</span></h1>
+        <p class="lede" style="max-width:46ch">Your Mac hosts the game, keeps the score and puts the scoreboard on any screen in the house. Everything runs over your own Wi-Fi.</p>
+        <div class="cta"><a class="open-mail" href="mailto:courtney@praterapps.com?subject=Tell%20me%20when%20Prater%20Studio%20launches">Tell me when it launches</a></div>
+        <div class="facts"><span>Mac</span><span>Works with Prater on iPhone and iPad</span><span>No accounts</span><span>Stays on your Wi-Fi</span></div>
+      </div>
+    </div>
+  </section>
+  <section aria-labelledby="sf">
+    <div class="wrap">
+      <p class="eyebrow">What it does</p>
+      <h2 class="h2" id="sf">Run the game from the couch.</h2>
+      <p class="sub">Prater Studio is still being built. Here's what it does in our development builds, so you know what's coming.</p>
+      <div class="games">__FEATURES__</div>
+    </div>
+  </section>
+  <section class="pr-scoreboard" aria-labelledby="sb">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">New</p>
+        <h2 class="h2" id="sb">A scoreboard on every screen.</h2>
+        <p class="sub">Turn on Scoreboard on Wi-Fi in Prater Studio and scan its QR code. Any browser at home shows the live clock and scores. The link has a private key, only works on your Wi-Fi, and stops working when you make a new link or quit Studio.</p>
+      </div>
+      <div class="sbdemo" aria-hidden="true">
+        <div class="sbtop"><div><small>PRATER SCOREBOARD</small><b>Hide &amp; Seek</b><i>Seeking</i></div><strong>1:27</strong></div>
+        <div class="row"><span>1</span><b>Mia<em>Seeker</em></b><u></u><strong>40</strong></div>
+        <div class="row"><span>2</span><b>Leo<em>Hider</em></b><u>Found</u><strong>10</strong></div>
+        <div class="row"><span>3</span><b>Ava<em>Hider</em></b><u></u><strong>0</strong></div>
+      </div>
+    </div>
+  </section>
+  <section class="pr-close" aria-labelledby="gt">
+    <div class="wrap">
+      <h2 class="h2" id="gt">Start with Prater on iPhone today.</h2>
+      <p class="sub" style="margin-left:auto;margin-right:auto">Prater Studio adds to the games you already play. You don't need a Mac to play Prater.</p>
+      <div class="cta">__BADGE__</div>
+      <div class="links"><a href="/apps/prater/">Back to Prater ›</a><a href="mailto:courtney@praterapps.com?subject=Prater%20Studio">Ask about Prater Studio ›</a><a href="/privacy.html">Privacy Policy ›</a></div>
+      <p class="note" style="margin:30px auto 0">Prater Studio is in development. Features can change before release.</p>
+    </div>
+  </section>
+</main>
+"""
+
+STUDIO_CSS = """
+.pr .open-mail{display:inline-flex;align-items:center;height:56px;padding:0 26px;border-radius:14px;background:var(--cyan);color:#06121a;font-weight:700;font-size:18px;text-decoration:none}
+.pr-scoreboard .split{align-items:center}
+.sbdemo{background:#0a0e18;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.sbdemo .sbtop{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px}
+.sbdemo small{display:block;color:var(--cyan2);font-weight:800;letter-spacing:.14em;font-size:11px}
+.sbdemo .sbtop b{display:block;font-size:26px;color:#fff}
+.sbdemo i{font-style:normal;color:var(--soft)}
+.sbdemo .sbtop strong{font-size:54px;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.sbdemo .row{display:grid;grid-template-columns:28px 1fr auto 44px;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:8px;color:#fff}
+.sbdemo .row span{color:var(--soft)}
+.sbdemo .row em{display:block;font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.sbdemo .row u{text-decoration:none;font-size:11px;font-weight:800;text-transform:uppercase;background:rgba(255,255,255,.1);border-radius:99px;padding:3px 9px}
+.sbdemo .row u:empty{display:none}
+.sbdemo .row strong{text-align:right;font-variant-numeric:tabular-nums}
+"""
+
+
+def build_studio(prater_page):
+    page = prater_page
+    title, desc = "Prater Studio for Mac — Prater Apps", "Prater Studio turns your Mac into the game master's station: host games, replays, highlights and a scoreboard for any browser at home. In development."
+    page = re.sub(r"<title>.*?</title>", f"<title>{E(title)}</title>", page, count=1)
+    page = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*', lambda m: m.group(1) + E(desc), page)
+    page = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + E(title), page)
+    page = page.replace('href="https://praterapps.com/apps/prater/"', 'href="https://praterapps.com/apps/prater/studio/"')
+    page = page.replace("</style>", STUDIO_CSS + "</style>", 1)
+    feats = "".join(f'<article class="game">{tag(DEV)}<h3>{E(n)}</h3><p>{E(d)}</p></article>' for n, d in STUDIO_FEATURES)
+    main = (STUDIO_MAIN.replace("__DEV__", LABEL[DEV]).replace("__FEATURES__", feats).replace("__BADGE__", badge()))
+    page, n = re.subn(r"<main id=\"main\".*?</main>\s*", lambda m: main, page, count=1, flags=re.S)
+    assert n == 1
+    os.makedirs(f"{OUT}/apps/prater/studio", exist_ok=True)
+    open(f"{OUT}/apps/prater/studio/index.html", "w").write(page)
+    print("studio page:", f"{OUT}/apps/prater/studio/index.html")
 
 
 if __name__ == "__main__":
