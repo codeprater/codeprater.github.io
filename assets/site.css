@@ -270,6 +270,12 @@ a{color:inherit}
 .cta-panel{text-align:center;background:var(--tint)}
 .cta-panel p{max-width:60ch;margin:0 auto 18px}
 .cta-panel .btn{background:var(--accent);color:var(--onAccent)}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cta-panel .btn.ghost{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--line)}
+.cta-alt{margin:16px auto 0;font-size:15px;opacity:.85}
+.copy-btn{font:inherit;font-size:14px;font-weight:600;margin-left:6px;padding:4px 10px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.copy-btn:hover{background:color-mix(in srgb,var(--accent) 10%,#fff)}
 @media (max-width:760px){
   .hero.focus{padding-top:40px}
   .three{grid-template-columns:1fr}

@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(os.path.dirname(__file__)))
 GEN = os.path.dirname(__file__)
 LOOKUP = ({r["trackId"]: r for r in json.load(open(f"{SRC}/lookup.json"))["results"] if r.get("wrapperType") == "software"}
           if os.path.exists(f"{SRC}/lookup.json") else {})   # only the full build needs App Store data
-V = 8   # cache-buster for site.css / site.js
+V = 9   # cache-buster for site.css / site.js
 E = html.escape
 LIVE_COUNT = len(APPS)
 
@@ -281,7 +281,11 @@ def build_home():
     <div class="panel cta-panel" style="{theme(flag)}">
       <h3 id="pl">Bring YAPPP to your classroom or practice</h3>
       <p>We're working with a small group of speech-language pathologists, special-education teachers and families. Tell us who you support and what you use today, and we'll set you up and listen to everything you say.</p>
-      <a class="btn" href="mailto:courtney@praterapps.com?subject=YAPPP%20pilot&body=I%20am%20a%20(SLP%20%2F%20teacher%20%2F%20parent)%20and%20I%20support%3A%20">Join the pilot</a>
+      <div class="cta-row">
+        <a class="btn" href="mailto:courtney@praterapps.com?subject=YAPPP%20pilot&body=I%20am%20a%20(SLP%20%2F%20teacher%20%2F%20parent)%20and%20I%20support%3A%20">Join the pilot</a>
+        <a class="btn ghost" href="https://mail.google.com/mail/?view=cm&fs=1&to=courtney@praterapps.com&su=YAPPP%20pilot&body=I%20am%20a%20(SLP%20%2F%20teacher%20%2F%20parent)%20and%20I%20support%3A%20" target="_blank" rel="noopener">Use Gmail</a>
+      </div>
+      <p class="cta-alt">No mail app? Email <a href="mailto:courtney@praterapps.com?subject=YAPPP%20pilot">courtney@praterapps.com</a> with the subject &ldquo;YAPPP pilot&rdquo; <button type="button" class="copy-btn" data-copy="courtney@praterapps.com">Copy email</button></p>
     </div>
   </section>
 

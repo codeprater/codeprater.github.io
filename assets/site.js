@@ -60,4 +60,12 @@
 
   // Close the mobile menu after picking an in-page link
   document.querySelectorAll('.gh nav a[href^="/#"]').forEach(a => a.addEventListener("click", () => gh.classList.remove("open")));
+
+  // Copy-to-clipboard buttons (e.g. the pilot email address)
+  document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async () => {
+    const label = b.textContent;
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Copied!"; }
+    catch { window.prompt("Copy this email address:", b.dataset.copy); }
+    setTimeout(() => { b.textContent = label; }, 2000);
+  }));
 })();
