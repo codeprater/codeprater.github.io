@@ -237,6 +237,24 @@ PLUGGEDIN = dict(slug="pluggedin", name="PluggedIn", tagline="Hire local help or
 # Coming-soon apps (not on the App Store yet). Each gets a page at /apps/<slug>/.
 # about = list of (heading, paragraph or list of bullets). platforms = where it will run.
 SOON = [
+    dict(slug="enoch", name="ENOCH", full="ENOCH — The Instructions", tagline="The Book of Enoch, read across Enoch's own 364-day year.",
+         cat="Reference", accent="#C6AD79", deep="#111610", tint="#EDE5D2", soon=True, platforms=["iPhone", "iPad", "Apple Watch"],
+         privacy="/enoch/privacy/", support="/enoch/support/",
+         about=[
+             ("", "ENOCH presents the Book of Enoch in R. H. Charles's 1917 English translation, the public-domain edition from the SPCK. The whole book is read across the 364-day solar year described in the book itself, one portion a day."),
+             ("What's inside", [
+                 "The complete Book of Enoch, all 108 chapters, with nothing added to the text",
+                 "A 364-day calendar that follows the sun's course as chapter 72 describes it",
+                 "Today's reading, or a chapter a day if you prefer",
+                 "Read aloud with natural voices that run on your device",
+                 "Sunrise, sunset and the real moon phase for where you are",
+                 "Bookmarks, your own private notes and a reading history",
+                 "Source details for every passage, so you can see where each word comes from",
+                 "Home Screen widgets and an Apple Watch app",
+                 "Works offline, with no accounts, ads or tracking",
+             ]),
+             ("Status", "ENOCH is in its final checks before it goes to the App Store, for iPhone and iPad."),
+         ]),
     dict(slug="owwl", name="OWWL", tagline="Private messaging you can answer with your face.",
          cat="Social", accent="#F2B84B", deep="#0E1330", tint="#E9EAF8", soon=True, platforms=["iPhone", "iPad"],
          about=[

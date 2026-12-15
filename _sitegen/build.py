@@ -590,7 +590,8 @@ def build_soon(app):
         <div class="links">
           <a href="{notify}">Tell me when it launches <span>›</span></a>
           <a href="mailto:courtney@praterapps.com?subject={E(name)}">Ask about {E(name)} <span>›</span></a>
-          <a href="/privacy.html">Privacy Policy <span>›</span></a>
+          {f'<a href="{app["support"]}">Support <span>›</span></a>' if app.get("support") else ""}
+          <a href="{app.get("privacy", "/privacy.html")}">Privacy Policy <span>›</span></a>
         </div>
       </aside>
     </div>
