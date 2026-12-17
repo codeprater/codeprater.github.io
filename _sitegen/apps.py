@@ -81,6 +81,35 @@ COMING IN THE NEXT UPDATE
 
 Questions or a problem with the app? Email courtney@praterapps.com and we'll help."""
 
+WINK_DESC = """Wink One is your digital name tag. Turn on your beacon and the people around you can see what you offer and what you need, without saying a word.
+
+At an expo, a coffee shop or a ballgame, Wink One quietly matches you with people nearby. Someone close by has the framing hammer you want? You both get a notification. Nobody sees who you are until you both send a Wink.
+
+THREE SECTIONS, ONE BEACON
+• Pro: your name, business and badges like Hiring or Open to Work
+• Fit: the pieces you're wearing, prices and where to buy them
+• Stuff: what you're selling and what you're looking for
+
+FIND THEM IN THE ROOM
+• Scan the room in the camera or on a map, or switch to a list
+• Distance and an arrow that walk you to them after you both Wink
+• Precise mode on iPhones with LiDAR
+• Shop and Expo tabs for listings and exhibitors near you
+
+PRIVATE BY DESIGN
+• No account and no feed
+• Anonymous until you both Wink
+• No facial recognition and no face data
+• Ghost Mode and a beacon timer that turns your beacon off for you
+• Report and Block on every match and every message
+
+WORKS WITH SIRI AND APPLE WATCH
+Say "Turn on my Wink One beacon" or "Wink One Ghost Mode." See matches and your beacon timer on Apple Watch.
+
+Wink One is for adults 18 and over. Meet in public places.
+
+Made in Detroit by Prater Apps."""
+
 APPS = [
     dict(id=6759991282, slug="yappp", name="YAPPP", full="YAPPP: AAC Talk & Sign", show_store_name=True,
          tagline="Tap a tile and YAPPP speaks. AAC and ASL for nonspeaking people and everyone who supports them.",
@@ -186,8 +215,15 @@ Made to feel real
 - Haptics and beat cues that keep you in time
 - Reduced Motion option and VoiceOver support
 - Plays in landscape on iPhone and iPad"""),
-    dict(id=6804324442, slug="wink-one", name="Wink One", tagline="Note-passing for real life.",
-         cat="Social", accent="#E9A93A", deep="#1C2A60", tint="#FCEFD8"),
+    dict(id=6847708446, slug="enoch", name="ENOCH", full="ENOCH The Instructions", show_store_name=True,
+         tagline="The Book of Enoch, read across Enoch's own 364-day year.",
+         cat="Reference", accent="#C6AD79", deep="#111610", tint="#EDE5D2",
+         links=[("Support", "/enoch/support/"), ("Privacy Policy", "/enoch/privacy/")],
+         icon_url="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/b4/f3/e4b4f3b3-9255-031f-5b32-1ff24f3667f8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+         shot_urls=['https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/db/42/51db421e-66a1-a55b-7055-6e616100af3c/iphone-02-calendar.jpg/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/a0/1f/1da01f2a-73df-7d82-7edb-3e865358d9bf/iphone-03-library.jpg/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/14/a3/0014a3c7-5db3-5cf1-1d65-0c6b09eadd91/iphone-05-source-record.jpg/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/51/7a/48517a62-44e6-2617-5acf-b33a5b2e275a/iphone-06-search.jpg/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/3f/f9/2b3ff933-90bd-66bb-db0b-3997d1600102/iphone-07-healing.jpg/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/ab/15/9fab1574-141e-4efa-e46f-42b1ecf0da1f/iphone-09-settings.jpg/600x1300bb.jpg']),
+    dict(id=6804324442, slug="wink-one", name="Wink One", tagline="Your digital name tag. Meet, match and find people nearby.",
+         cat="Social", accent="#E9A93A", deep="#1C2A60", tint="#FCEFD8", desc=WINK_DESC,
+         links=[("Support", "/winkone/support/"), ("Privacy Policy", "/privacy.html#wink-one")]),
     dict(id=6758415886, slug="roozer-signals", name="ROOZER!", tagline="Send energy, mood and reaction without typing a paragraph.",
          cat="Social", accent="#F0A030", deep="#24160A", tint="#FDEBD0"),
     dict(id=6758159950, slug="roozer", name="ROOZER", tagline="Face, eye and voice challenge games. Don't flinch.",
@@ -237,24 +273,6 @@ PLUGGEDIN = dict(slug="pluggedin", name="PluggedIn", tagline="Hire local help or
 # Coming-soon apps (not on the App Store yet). Each gets a page at /apps/<slug>/.
 # about = list of (heading, paragraph or list of bullets). platforms = where it will run.
 SOON = [
-    dict(slug="enoch", name="ENOCH", full="ENOCH — The Instructions", tagline="The Book of Enoch, read across Enoch's own 364-day year.",
-         cat="Reference", accent="#C6AD79", deep="#111610", tint="#EDE5D2", soon=True, platforms=["iPhone", "iPad", "Apple Watch"],
-         privacy="/enoch/privacy/", support="/enoch/support/",
-         about=[
-             ("", "ENOCH presents the Book of Enoch in R. H. Charles's 1917 English translation, the public-domain edition from the SPCK. The whole book is read across the 364-day solar year described in the book itself, one portion a day."),
-             ("What's inside", [
-                 "The Book of Enoch word for word, with nothing added to the text: 107 of its 108 chapters today, with chapter 38 still being added",
-                 "A 364-day calendar that follows the sun's course as chapter 72 describes it",
-                 "Today's reading, or a chapter a day if you prefer",
-                 "Read aloud with natural voices that run on your device, for passages checked against the source",
-                 "Sunrise, sunset and the real moon phase for where you are",
-                 "Bookmarks, your own private notes and a reading history",
-                 "Source details for every passage, so you can see where each word comes from",
-                 "Home Screen widgets and an Apple Watch app",
-                 "Works offline, with no accounts, ads or tracking",
-             ]),
-             ("Status", "ENOCH is in its final checks before it goes to the App Store, for iPhone, iPad and Apple Watch."),
-         ]),
     dict(slug="owwl", name="OWWL", tagline="Private messaging you can answer with your face.",
          cat="Social", accent="#F2B84B", deep="#0E1330", tint="#E9EAF8", soon=True, platforms=["iPhone", "iPad"],
          about=[

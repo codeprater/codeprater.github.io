@@ -389,6 +389,10 @@ def build_app(app):
     release_note = '<p class="kicker">Approved for distribution on iOS</p>' if app["slug"] in ("ahem", "honey-badger") else ""
     if app["slug"] == "aucommadate":
         release_note = '<p class="kicker">Version 3.0 is live on the App Store.</p>'
+    if app["slug"] == "enoch":
+        release_note = '<p class="kicker">Now on the App Store for iPhone, iPad and Apple Watch.</p>'
+    if app["slug"] == "wink-one":
+        release_note = '<p class="kicker">Wink One 2.0 is coming to the App Store.</p>'
     lk = LOOKUP[app["id"]]
     url = store_url(app)
     shots = app["shots"]
