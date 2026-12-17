@@ -60,6 +60,7 @@ GAMES
 PLAY ACROSS YOUR DEVICES
 • Apple Watch: play from your wrist
 • Apple TV: a live scoreboard so the whole room can follow the game
+• AirPods: egg sounds in your ears, and nod or shake your head to repeat or skip a quest
 • Prater Studio on Mac: watch every camera and follow the match
 
 FAIR AND PRIVATE
@@ -71,7 +72,6 @@ COMING IN THE NEXT UPDATE
 • Egg Hunt in the dark: a flashlight switch, glowing eggs, and a home map so eggs never land in the same spots twice
 • Tap an egg to grab it, or scoop your wrist with Apple Watch, with hot and cold taps as you get close
 • Lift quests: lift something real, like the book on the table, and an egg pops out from under it
-• Egg sounds in AirPods, and nod or shake your head to repeat or skip a quest
 • Watch a game live on another iPhone or iPad, Handoff between devices, and a Settings page with a clear screen mode
 • Room codes: players type the host's 4-digit code (or scan its QR code) to join, and nearby devices without it are kept out
 • Apple TVs, Macs and other iPhones or iPads only show a game after the host taps Allow

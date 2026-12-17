@@ -36,14 +36,14 @@ SHOTS = [
 NOW, NEXT, DEV, PLAN = "now", "next", "dev", "plan"
 LABEL = {NOW: "Available now", NEXT: "Next update", DEV: "In development", PLAN: "Planned"}
 
-# Devices: status follows the App Store listing (iPhone, iPad, Apple Watch and Apple silicon Mac today).
+# Devices: status follows the App Store listing (iPhone, iPad, Apple Watch, Apple silicon Mac, Apple TV and AirPods today).
 DEVICES = [
     ("iPhone", "AR camera, game host and controller.", NOW, "phone"),
     ("iPad", "A bigger window into the same game.", NOW, "ipad"),
     ("Apple Watch", "Your team and score on your wrist.", NOW, "watch"),
     ("Mac", "Runs Prater on Apple silicon Macs.", NOW, "mac"),
-    ("AirPods", "Egg sounds in your ears, nod to repeat a quest.", NEXT, "airpods"),
-    ("Apple TV", "The family scoreboard on the big screen.", DEV, "tv"),
+    ("AirPods", "Egg sounds in your ears, nod to repeat a quest.", NOW, "airpods"),
+    ("Apple TV", "The family scoreboard on the big screen.", NOW, "tv"),
     ("HomePod", "Countdowns and announcements for the room.", PLAN, "homepod"),
 ]
 
