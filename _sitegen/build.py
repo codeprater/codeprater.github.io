@@ -388,6 +388,17 @@ PROMO = {
     <p class="promo-sub">45 seconds: turn on your beacon, point your camera, match and meet. Made for expos, trade shows, job fairs and local shops.</p>
     <div class="promo-video"><video src="/media/winkone-pitch.mp4" poster="/media/winkone-pitch.jpg" controls playsinline preload="metadata"
       aria-label="45-second Wink One video: AR beacons, Pro Beacon name tags, Fit Beacon outfit callouts, matching and finding people nearby"></video></div>
+  </section>
+  <section class="asec wrap" id="qr" aria-labelledby="qrh">
+    <div class="panel" style="display:flex;flex-wrap:wrap;align-items:center;gap:24px">
+      <img src="/assets/apps/wink-one/app-store-qr.svg" alt="QR code that opens Wink One on the App Store" width="150" height="150"
+        style="background:#fff;border-radius:16px;padding:8px;border:1px solid rgba(14,33,72,.1)">
+      <div style="flex:1;min-width:240px">
+        <h2 id="qrh" style="margin-bottom:8px">Scan to get Wink One</h2>
+        <p style="margin:0 0 14px">Point your iPhone camera at the code to open Wink One on the App Store. Put it on your booth sign, flyer or slides.</p>
+        <a class="btn ghost" href="/assets/apps/wink-one/app-store-qr.png" download="Wink-One-App-Store-QR.png">Download QR code (PNG)</a>
+      </div>
+    </div>
   </section>""",
 }
 
