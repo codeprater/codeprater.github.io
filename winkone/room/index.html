@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wink One room — Prater Apps</title>
+<meta name="description" content="See who turned on their Wink One beacon at this event.">
+<link rel="canonical" href="https://praterapps.com/winkone/room/">
+<meta property="og:title" content="Wink One room — Prater Apps">
+<meta property="og:description" content="See who turned on their Wink One beacon at this event.">
+<meta name="theme-color" content="#FBF3E6">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,800..900&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=9">
+
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-itunes-app" content="app-id=6804324442">
+<link rel="stylesheet" href="/winkone/room/room.css?v=1">
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<header class="gh" id="gh">
+  <div class="wrap bar">
+    <a class="logo" href="/" aria-label="Prater Apps home"><img class="p" src="/assets/logo.png" alt="" width="30" height="30"><span>Prater Apps</span></a>
+    <nav aria-label="Site">
+      <a class="nl" href="/">YAPPP</a><a class="nl" href="/#pilot">Schools &amp; SLPs</a><a class="nl" href="/apps/">All apps</a><a class="nl" href="/#about">About</a>
+      <button class="icon-btn" id="searchBtn" aria-label="Search apps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></svg></button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+  </div>
+</header>
+<div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search apps">
+  <div class="scrim" data-close></div>
+  <div class="panel">
+    <div class="field"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></svg>
+      <input id="q" type="search" placeholder="Search Prater Apps" autocomplete="off" aria-label="Search apps">
+      <button class="icon-btn" data-close aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <h4 id="qlabel">Quick links</h4>
+    <ul class="results" id="results"></ul>
+  </div>
+</div>
+<main id="main" class="wrap room">
+  <p class="eyebrow">Wink One room</p>
+  <h1 id="roomTitle">Who's beaconing here</h1>
+  <p class="lede">People at this event who turned on their Wink One beacon. You only see what each person chose to share: no names, no photos.</p>
+  <p class="status" role="status" aria-live="polite"><span class="dot" id="roomDot"></span><span id="roomStatus">Loading…</span></p>
+  <div class="panel get">
+    <p><strong>Want to match and meet?</strong> Get Wink One to turn on your own beacon, send a Wink, and find people in the room with AR. 18+.</p>
+    <a class="btn" href="https://apps.apple.com/us/app/id6804324442">Get Wink One</a>
+  </div>
+  <h2 class="sr" id="roomCount">Beacons</h2>
+  <ul class="list" id="roomList" hidden></ul>
+  <div class="panel empty" id="roomEmpty" hidden></div>
+  <p class="fine">Beacons turn off by themselves when their timer ends, in Ghost Mode, or when the event closes. <a href="/winkone/support/">Wink One support</a> · <a href="/privacy.html#wink-one">Privacy</a></p>
+</main>
+<footer class="gf">
+  <div class="wrap cols">
+    <div>© 2026 Prater Apps LLC · Eastpointe, Michigan</div>
+    <div class="links"><a href="/apps/">All apps</a><a href="/pluggedin/">PluggedIn</a><a href="/privacy.html">Privacy Policy</a>
+      <a href="mailto:courtney@praterapps.com">courtney@praterapps.com</a>
+      <a href="https://apps.apple.com/us/developer/courtney-prater/id1673042208">App Store</a>
+      <a href="https://www.linkedin.com/company/praterapps/" rel="noopener" target="_blank">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/courtney-prater-55651a264/" rel="me noopener" target="_blank">Courtney on LinkedIn</a></div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=9" defer></script>
+<script src="/winkone/room/config.js?v=1"></script>
+<script src="/winkone/room/room.js?v=1" defer></script>
+</body>
+</html>

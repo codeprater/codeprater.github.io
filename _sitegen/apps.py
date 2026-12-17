@@ -123,6 +123,7 @@ APPS = [
     # Live on the App Store (iOS) since Dec 2026. Icon is local; screenshots load from the App Store.
     dict(id=6811483796, slug="prater", name="Prater", tagline="Family AR games that turn your home into the playground.",
          cat="Games", accent="#1CC8E6", deep="#0C101C", tint="#DFF7FC", desc=PRATER_DESC,
+         links=[("Support", "/prater/support/"), ("Privacy Policy", "/prater/privacy.html")],
          shot_urls=["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/e7/3e/9ee73e1b-0620-89d7-d831-28ae458ddf51/iphone63_1.png/600x1300bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/61/a5/1b61a55b-1e2c-26b9-fb56-5036e5e587a9/iphone63_2.png/600x1300bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/29/d3/a929d3ed-2036-1d09-5d0a-553afa17bb6a/iphone63_3.png/600x1300bb.jpg",

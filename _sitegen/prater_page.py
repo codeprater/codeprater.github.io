@@ -310,8 +310,8 @@ def main_html(qr):
       </dl>
       <div class="links">
         <a href="{STORE}" target="_blank" rel="noopener">View on the App Store ↗</a>
-        <a href="mailto:courtney@praterapps.com?subject=Prater%20support">Get support ›</a>
-        <a href="/privacy.html">Privacy Policy ›</a>
+        <a href="/prater/support/">Get support ›</a>
+        <a href="/prater/privacy.html">Privacy Policy ›</a>
       </div>
     </div>
   </section>
@@ -462,7 +462,7 @@ STUDIO_MAIN = """<main id="main" class="pr">
       <h2 class="h2" id="gt">Start with Prater on iPhone today.</h2>
       <p class="sub" style="margin-left:auto;margin-right:auto">Prater Studio adds to the games you already play. You don't need a Mac to play Prater.</p>
       <div class="cta">__BADGE__</div>
-      <div class="links"><a href="/apps/prater/">Back to Prater ›</a><a href="mailto:courtney@praterapps.com?subject=Prater%20Studio">Ask about Prater Studio ›</a><a href="/privacy.html">Privacy Policy ›</a></div>
+      <div class="links"><a href="/apps/prater/">Back to Prater ›</a><a href="mailto:courtney@praterapps.com?subject=Prater%20Studio">Ask about Prater Studio ›</a><a href="/prater/privacy.html">Privacy Policy ›</a></div>
       <p class="note" style="margin:30px auto 0">Prater Studio is in development. Features can change before release.</p>
     </div>
   </section>
