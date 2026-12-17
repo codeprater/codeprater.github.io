@@ -178,6 +178,7 @@ CSS = """
 /* next update + roadmap */
 .pr .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);margin-top:44px}
 .pr .list{list-style:none;margin:0;padding:0}
+.pr .pr-promo{width:100%;max-width:1100px;aspect-ratio:16/9;border-radius:24px;background:#1A0F2E;display:block;margin:24px auto 0}
 .pr .list li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--soft);line-height:1.5}
 .pr .list li b{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#fff;font-size:18px;margin-bottom:4px}
 .pr .note{font-size:13.5px;color:#8792a6;line-height:1.5;margin-top:22px;max-width:70ch}
@@ -228,6 +229,16 @@ def main_html(qr):
         <div class="facts"><span>Free</span><span>No ads</span><span>No accounts</span><span>Ages 9+</span><span>iOS 26 or later</span></div>
       </div>
       <div class="stage">{phone(0, eager=True)}</div>
+    </div>
+  </section>
+
+  <section id="video" aria-labelledby="vd">
+    <div class="wrap">
+      <p class="eyebrow">Watch</p>
+      <h2 class="h2" id="vd">Your house is the game board.</h2>
+      <p class="sub">45 seconds of Egg Hunt, the family race and lights-out Hide &amp; Seek.</p>
+      <video class="pr-promo" src="/media/prater-promo.mp4" poster="/media/prater-promo.jpg" controls playsinline preload="metadata"
+        aria-label="45-second Prater video: AR Egg Hunt, family race, Hide and Seek in the dark, scare level by age, and family-safe privacy"></video>
     </div>
   </section>
 

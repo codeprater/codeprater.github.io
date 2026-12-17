@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(os.path.dirname(__file__)))
 GEN = os.path.dirname(__file__)
 LOOKUP = ({r["trackId"]: r for r in json.load(open(f"{SRC}/lookup.json"))["results"] if r.get("wrapperType") == "software"}
           if os.path.exists(f"{SRC}/lookup.json") else {})   # only the full build needs App Store data
-V = 9   # cache-buster for site.css / site.js
+V = 10   # cache-buster for site.css / site.js
 E = html.escape
 LIVE_COUNT = len(APPS)
 
@@ -382,6 +382,16 @@ def support_links(app):
             '          <a href="/privacy.html">Privacy Policy <span>›</span></a>')
 
 
+PROMO = {
+    "wink-one": """<section class="asec wrap" id="video" aria-labelledby="vd">
+    <h2 id="vd">See how Wink One works</h2>
+    <p class="promo-sub">45 seconds: turn on your beacon, point your camera, match and meet. Made for expos, trade shows, job fairs and local shops.</p>
+    <div class="promo-video"><video src="/media/winkone-pitch.mp4" poster="/media/winkone-pitch.jpg" controls playsinline preload="metadata"
+      aria-label="45-second Wink One video: AR beacons, Pro Beacon name tags, Fit Beacon outfit callouts, matching and finding people nearby"></video></div>
+  </section>""",
+}
+
+
 def build_app(app):
     release_note = '<p class="kicker">Approved for distribution on iOS</p>' if app["slug"] in ("ahem", "honey-badger") else ""
     if app["slug"] == "aucommadate":
@@ -389,7 +399,7 @@ def build_app(app):
     if app["slug"] == "enoch":
         release_note = '<p class="kicker">Now on the App Store for iPhone, iPad and Apple Watch.</p>'
     if app["slug"] == "wink-one":
-        release_note = '<p class="kicker">Wink One 2.0 is coming to the App Store.</p>'
+        release_note = '<p class="kicker">Wink One 2.0 is live on the App Store.</p>'
     lk = LOOKUP[app["id"]]
     url = store_url(app)
     shots = app["shots"]
@@ -446,6 +456,7 @@ def build_app(app):
     </div>
   </section>
   {yappp_os.sections() if app['slug'] == 'yappp' else ''}
+  {PROMO.get(app['slug'], '')}
   {gallery}
   <section class="asec wrap" id="about-app" aria-labelledby="ft">
     <h2 id="ft">About {E(app['name'])}</h2>
