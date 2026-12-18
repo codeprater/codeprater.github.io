@@ -1,0 +1,11 @@
+/* Shared finish for the original, directly addressable pages */
+.gh,.site-header{backdrop-filter:blur(22px) saturate(140%);box-shadow:0 8px 34px #0b19320c}
+.gh .logo .p{border-radius:24%}
+body:has(.gh) main.wrap{margin:clamp(16px,4vw,58px) auto;background:#ffffffdd;border:1px solid #fff;border-radius:24px;padding-inline:clamp(18px,4vw,44px);box-shadow:0 20px 75px #1326430d;overflow-wrap:anywhere}
+body:has(.gh) main.wrap h1{letter-spacing:-.04em}
+.asec .phone,.ahero .phone,.ahero .icon,.pr-hero .appicon,.site-header .brand{transition:transform .4s ease}
+.asec video,.pr-promo,.watch video{max-height:78vh;object-fit:contain}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.ahero .phone:hover,.pr-hero .appicon:hover,.ahero .icon:hover,.site-header .brand:hover{transform:perspective(850px) rotateY(-10deg) rotateX(4deg) translateY(-4px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

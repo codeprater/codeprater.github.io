@@ -101,6 +101,8 @@ def head(title, desc, canonical, extra=""):
 {FONTS}
 <link rel="stylesheet" href="/assets/site.css?v={V}">
 {extra}
+<link rel="stylesheet" href="/assets/universe.css?v=1">
+<script defer src="/assets/universe.js?v=1"></script>
 </head>
 """
 
@@ -227,7 +229,7 @@ def build_home():
              "".join(f'<img src="{shot_src(flag, flag["shots"][i][0])}" alt="YAPPP screenshot" loading="lazy">'
                      for i in (1, 0, 4) if i < len(flag["shots"])))   # caregivers · board · progress
     lane = [by_slug(s) for s in LANE[1:]]
-    page = head("Prater Apps — AAC and communication apps for nonspeaking people",
+    page = head("PraterApps — Independent apps from Detroit",
                 HOME_DESC, "/")
     page += "<body>\n" + header() + f"""<main id="main">
   <section class="band" style="{theme(flag)}">
