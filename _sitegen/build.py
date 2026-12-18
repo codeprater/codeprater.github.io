@@ -383,6 +383,31 @@ def support_links(app):
 
 
 PROMO = {
+    "truss": """<section class="asec wrap" id="video" aria-labelledby="vd">
+    <h2 id="vd">See how TRUSS works</h2>
+    <p class="promo-sub">Seven minutes on trading rented walkie talkies for TRUSS: push to talk from iPhone, Apple Watch and AirPods, a searchable radio log, timecards, the crew map and safety alerts.</p>
+    <div class="promo-video"><video src="/media/truss-explainer.mp4" poster="/media/truss-explainer.jpg" controls playsinline preload="none"
+      aria-label="7-minute TRUSS video: push to talk, live subtitles, the radio log, call time and meal alerts, timecards, the crew map, safety alerts and privacy"></video></div>
+  </section>""",
+    "aucommadate": """<section class="asec wrap" id="video" aria-labelledby="vd">
+    <h2 id="vd">See how Au'commadate works</h2>
+    <p class="promo-sub">Five minutes: plan a Detroit date in one sentence, swipe the date cards, meet in the middle with Link Up, and get every stop planned.</p>
+    <div class="promo-video"><video src="/media/aucommadate-explainer.mp4" poster="/media/aucommadate-explainer.jpg" controls playsinline preload="none"
+      aria-label="5-minute Au'commadate video: one-sentence date planning, date cards, Link Up, the Detroit guide and the Apple Watch app"></video></div>
+  </section>""",
+    "hawt-potato": """<section class="asec wrap" id="video" aria-labelledby="vd">
+    <h2 id="vd">HAWT POTATO 4.0 is coming in 3D</h2>
+    <p class="promo-sub">A first look at the next update: all 10 potato characters in real-time 3D, a lava Court, live 1v1 and HAWT HOCKEY. Version 4.0 isn't out yet. HAWT POTATO is on the App Store today.</p>
+    <div class="promo-video"><video src="/media/hawt-potato-explainer.mp4" poster="/media/hawt-potato-explainer.jpg" controls playsinline preload="none"
+      aria-label="6-minute HAWT POTATO 4.0 preview: 3D potato characters, ROBOTATO, live 1v1, HAWT HOCKEY and live parties"></video></div>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin-top:28px">
+      <video src="/media/hawt-potato-short.mp4" poster="/media/hawt-potato-short.jpg" controls playsinline preload="none"
+        style="width:min(100%,300px);aspect-ratio:9/16;border-radius:24px;background:#0B0D14;box-shadow:var(--shadow);display:block"
+        aria-label="1-minute vertical HAWT POTATO 4.0 preview: flick to throw in live 1v1"></video>
+      <div style="flex:1;min-width:240px"><h3 style="margin:0 0 8px">The one-minute version</h3>
+        <p class="promo-sub" style="margin:0">Live 1v1: one potato, two phones, three lives. Flick your phone to throw it, and don't be holding it when it blows.</p></div>
+    </div>
+  </section>""",
     "wink-one": """<section class="asec wrap" id="video" aria-labelledby="vd">
     <h2 id="vd">See how Wink One works</h2>
     <p class="promo-sub">45 seconds: turn on your beacon, point your camera, match and meet. Made for expos, trade shows, job fairs and local shops.</p>
