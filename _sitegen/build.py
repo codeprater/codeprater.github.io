@@ -101,8 +101,8 @@ def head(title, desc, canonical, extra=""):
 {FONTS}
 <link rel="stylesheet" href="/assets/site.css?v={V}">
 {extra}
-<link rel="stylesheet" href="/assets/universe.css?v=1">
-<script defer src="/assets/universe.js?v=1"></script>
+<link rel="stylesheet" href="/assets/universe.css?v=2">
+<script defer src="/assets/universe.js?v=2"></script>
 </head>
 """
 
@@ -143,6 +143,9 @@ FOOTER = f"""<footer class="gf">
       <a href="mailto:courtney@praterapps.com">courtney@praterapps.com</a>
       <a href="https://apps.apple.com/us/developer/courtney-prater/id1673042208">App Store</a>
       <a href="https://www.linkedin.com/company/praterapps/" rel="noopener" target="_blank">LinkedIn</a>
+      <a href="https://www.tiktok.com/@praterapps" rel="me noopener" target="_blank">TikTok</a>
+      <a href="https://www.instagram.com/praterappsllc/" rel="me noopener" target="_blank">Instagram</a>
+      <a href="https://www.youtube.com/channel/UCqRyfFWlCk5c5F0n1wEjSaA" rel="me noopener" target="_blank">YouTube</a>
       <a href="https://www.linkedin.com/in/courtney-prater-55651a264/" rel="me noopener" target="_blank">Courtney on LinkedIn</a></div>
   </div>
 </footer>
