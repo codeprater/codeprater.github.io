@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(os.path.dirname(__file__)))
 GEN = os.path.dirname(__file__)
 LOOKUP = ({r["trackId"]: r for r in json.load(open(f"{SRC}/lookup.json"))["results"] if r.get("wrapperType") == "software"}
           if os.path.exists(f"{SRC}/lookup.json") else {})   # only the full build needs App Store data
-V = 10   # cache-buster for site.css / site.js
+V = 11   # cache-buster for site.css / site.js
 E = html.escape
 LIVE_COUNT = len(APPS)
 
@@ -618,6 +618,14 @@ def extra_sections():
   <!--/extra-->"""
 
 
+def soon_gallery(app):
+    """Optional pictures: gallery=[(file name, caption)] with files in assets/apps/<slug>/<file>.svg"""
+    if not app.get("gallery"):
+        return ""
+    cards = "".join(f'''<figure style="margin:0"><img src="/assets/apps/{app["slug"]}/{f}.svg" alt="Drawing of the room as {E(c)}" width="390" height="290" loading="lazy" style="width:100%;height:auto;display:block;border-radius:18px"><figcaption style="margin-top:8px;font-weight:700">{E(c)}</figcaption></figure>''' for f, c in app["gallery"])
+    return f'''<section class="asec wrap" aria-labelledby="gl"><h2 id="gl">{E(app["gallery_title"])}</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">{cards}</div></section>'''
+
+
 def build_soon(app):
     name = app["name"]
     blocks = []
@@ -655,6 +663,7 @@ def build_soon(app):
       <img class="bigicon dup" src="{icon}" alt="">
     </div>
   </section>
+  {soon_gallery(app)}
   <section class="asec wrap" id="about-app" aria-labelledby="ft">
     <h2 id="ft">About {E(name)}</h2>
     <div class="desc">

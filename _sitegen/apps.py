@@ -320,6 +320,28 @@ SOON = [
              ]),
              ("Status", "HEROLES is in development, starting on iPhone."),
          ]),
+    dict(slug="ready-or-knot", name="Ready or Knot", tagline="Pick a world. Get married in it.",
+         cat="Lifestyle", accent="#FFC65C", deep="#0F2B30", tint="#FFE9C2", soon=True, platforms=["iPhone", "iPad"],
+         privacy="/apps/ready-or-knot/privacy.html", support="/apps/ready-or-knot/support.html",
+         gallery=[("city", "Detroit at night"), ("garden", "Garden"), ("stars", "Among the stars"), ("sea", "Under the sea")],
+         gallery_title="Four worlds to start with",
+         about=[
+             ("", "Ready or Knot is a small wedding chapel we're planning in Detroit, where the walls become any world you pick. The app lets you look around, plan your day and join the waitlist."),
+             ("What the app does", [
+                 "Shows you the room in each world. Turn your phone to look around.",
+                 "Takes the day you want and your guest count, typed or spoken",
+                 "Maps out the whole day: when to leave, where to park, the forecast, the ceremony, a toast, a night out and the way home",
+                 "Emails us your plan when you want to join the waitlist",
+                 "Counts down to your day with a widget",
+                 "Works in English and Spanish",
+             ]),
+             ("Planned packages", [
+                 "Ready Now, $99: 30 minutes, up to 4 guests",
+                 "City Night, $299: 60 minutes, up to 12 guests, with a patio toast",
+                 "The Whole Night, $599: 90 minutes, up to 12 guests, with a longer patio party and a ride",
+             ]),
+             ("Status", "The chapel isn't open yet. A plan or a waitlist email doesn't reserve the room, and the app takes no payment. Prices may change before we open."),
+         ]),
 ]
 
 # Apps beyond the iPhone. live=True means the App Store lists that platform today.
