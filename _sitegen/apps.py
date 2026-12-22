@@ -134,6 +134,30 @@ APPS = [
     # Live Dec 22 2026. Has its own hand-written page at /agruu/ (videos, plans, support), so url points there.
     dict(id=6850295018, slug="agruu", name="AGRUU", url="/agruu/", tagline="Argue it out with an AI cast, then call the ref. 18+.",
          cat="Entertainment", accent="#FF6B1A", deep="#121219", tint="#FFE6D8"),
+    # Live Dec 22 2026 (iPhone and iPad, US only, free, 18+). Page: python3 build.py app ready-or-knot
+    dict(id=6850424523, slug="ready-or-knot", name="Ready or Knot", full="Ready or Knot Weddings", show_store_name=True,
+         tagline="Pick a world. Get married in it.",
+         cat="Lifestyle", accent="#FFC65C", deep="#0F2B30", tint="#FFE9C2",
+         links=[("Support", "/apps/ready-or-knot/support.html"), ("Privacy Policy", "/apps/ready-or-knot/privacy.html")],
+         gallery=[("city", "Detroit at night"), ("garden", "Garden"), ("stars", "Among the stars"), ("sea", "Under the sea")],
+         gallery_title="Four worlds to start with",
+         desc="""Ready or Knot is a small wedding chapel we're planning in Detroit, where the walls become any world you pick. The app lets you look around, plan your day and join the waitlist.
+
+What the app does
+- Shows you the room in each world. Turn your phone to look around.
+- Takes the day you want and your guest count, typed or spoken
+- Maps out the whole day: when to leave, where to park, the forecast, the ceremony, a toast, a night out and the way home
+- Emails us your plan when you want to join the waitlist
+- Counts down to your day with a widget
+- Works in English and Spanish
+
+Planned packages
+- Ready Now, $99: 30 minutes, up to 4 guests
+- City Night, $299: 60 minutes, up to 12 guests, with a patio toast
+- The Whole Night, $599: 90 minutes, up to 12 guests, with a longer patio party and a ride
+
+Before you plan
+The chapel isn't open yet. A plan or a waitlist email doesn't reserve the room, and the app takes no payment. Prices may change before we open."""),
     dict(id=6758161277, slug="passee", name="PASSEE", tagline="Greeting cards that move. Turn your photos into beautiful postcards.",
          cat="Social", accent="#E8734A", deep="#13202B", tint="#FFE9DD", featured=2),
     dict(id=6801964305, slug="hawt-potato", name="Hawt Potato", full="HAWT POTATO", tagline="A fast, fun hot-potato party game.",
@@ -323,28 +347,6 @@ SOON = [
                  "Kids play the heroes. Parents and loved ones play the villains.",
              ]),
              ("Status", "HEROLES is in development, starting on iPhone."),
-         ]),
-    dict(slug="ready-or-knot", name="Ready or Knot", tagline="Pick a world. Get married in it.",
-         cat="Lifestyle", accent="#FFC65C", deep="#0F2B30", tint="#FFE9C2", soon=True, platforms=["iPhone", "iPad"],
-         privacy="/apps/ready-or-knot/privacy.html", support="/apps/ready-or-knot/support.html",
-         gallery=[("city", "Detroit at night"), ("garden", "Garden"), ("stars", "Among the stars"), ("sea", "Under the sea")],
-         gallery_title="Four worlds to start with",
-         about=[
-             ("", "Ready or Knot is a small wedding chapel we're planning in Detroit, where the walls become any world you pick. The app lets you look around, plan your day and join the waitlist."),
-             ("What the app does", [
-                 "Shows you the room in each world. Turn your phone to look around.",
-                 "Takes the day you want and your guest count, typed or spoken",
-                 "Maps out the whole day: when to leave, where to park, the forecast, the ceremony, a toast, a night out and the way home",
-                 "Emails us your plan when you want to join the waitlist",
-                 "Counts down to your day with a widget",
-                 "Works in English and Spanish",
-             ]),
-             ("Planned packages", [
-                 "Ready Now, $99: 30 minutes, up to 4 guests",
-                 "City Night, $299: 60 minutes, up to 12 guests, with a patio toast",
-                 "The Whole Night, $599: 90 minutes, up to 12 guests, with a longer patio party and a ride",
-             ]),
-             ("Status", "The chapel isn't open yet. A plan or a waitlist email doesn't reserve the room, and the app takes no payment. Prices may change before we open."),
          ]),
 ]
 

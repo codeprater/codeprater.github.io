@@ -102,7 +102,7 @@ def head(title, desc, canonical, extra=""):
 <link rel="stylesheet" href="/assets/site.css?v={V}">
 {extra}
 <link rel="stylesheet" href="/assets/universe.css?v=2">
-<script defer src="/assets/universe.js?v=2"></script>
+<script defer src="/assets/universe.js?v=5"></script>
 </head>
 """
 
@@ -298,6 +298,7 @@ def build_home():
 
   <section class="sec wrap" aria-labelledby="release-news">
     <h2 id="release-news">Release news</h2>
+    <p><b>Ready or Knot Weddings</b> is approved for the App Store on iPhone and iPad. Look around four wedding worlds, plan your day and join the waitlist for the small chapel we're planning in Detroit. Free, for adults 18 and over in the US. <a href="/apps/ready-or-knot/">See Ready or Knot →</a></p>
     <p><b>AGRUU</b> is on the App Store for iPhone, iPad and Apple Watch. Bring a clip or a hot take, argue it out with an AI cast and call the ref. For adults 18 and over. <a href="/agruu/">See AGRUU →</a></p>
     <p><b>YAPPP 2.2</b> is on the App Store for iPhone, iPad and now Mac, and YAPPP for Apple TV is approved: new glass boards, a board for children under 3, an ASL board with your own sign videos, video replies from caregivers and help alerts. <b>YAPPP 2.3</b> is in testing, adding CarPlay and caregiver requests on the Lock Screen and Apple Watch. <a href="/apps/yappp/">See everything in YAPPP →</a></p>
     <p>Apple has approved <a href="/apps/honey-badger/">Honey Badger for iOS</a> and <a href="/apps/ahem/">Ahem.</a> for distribution.</p>
@@ -461,6 +462,11 @@ def build_app(app):
         release_note = '<p class="kicker">Version 3.0 is live on the App Store.</p>'
     if app["slug"] == "enoch":
         release_note = '<p class="kicker">Now on the App Store for iPhone, iPad and Apple Watch.</p>'
+    if app["slug"] == "ready-or-knot":
+        # Apple's page can lag the release by a day, so the second line hides itself after Dec 24 2026
+        release_note = ('<p class="kicker">New on the App Store for iPhone and iPad.</p>'
+                        '<p class="fine" id="fresh" style="color:#fff;opacity:.85">Released December 22. Apple can take up to a day to show the page, so if the link doesn\'t open yet, try again soon.</p>'
+                        '<script>if(Date.now()>Date.parse("2026-12-25T00:00:00-05:00"))document.getElementById("fresh").remove()</script>')
     if app["slug"] == "wink-one":
         release_note = '<p class="kicker">Wink One 2.0 is live on the App Store.</p>'
     lk = LOOKUP[app["id"]]
@@ -484,7 +490,7 @@ def build_app(app):
     same = [a for a in others if a["cat"] == app["cat"]][:3]
     more = (same + [a for a in others if a not in same])[:6]
     size = lk.get("fileSizeBytes")
-    size_txt = f"{int(size) / 1e6:.0f} MB" if size else "—"
+    size_txt = f"{int(size) / 1e6:.0f} MB" if size else ""
     info = [("Developer", "Prater Apps LLC"), ("App Store name", app.get("full", "") if app.get("show_store_name") else ""), ("Category", lk.get("primaryGenreName", app["cat"])), ("Price", lk.get("formattedPrice", "")),
             ("Age rating", lk.get("contentAdvisoryRating", "")), ("Size", size_txt), ("Version", lk.get("version", "")),
             ("Requires", f'iOS {lk.get("minimumOsVersion", "")} or later')]
@@ -520,6 +526,7 @@ def build_app(app):
   </section>
   {yappp_os.sections() if app['slug'] == 'yappp' else ''}
   {PROMO.get(app['slug'], '')}
+  {soon_gallery(app)}
   {gallery}
   <section class="asec wrap" id="about-app" aria-labelledby="ft">
     <h2 id="ft">About {E(app['name'])}</h2>
