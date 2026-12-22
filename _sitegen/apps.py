@@ -131,6 +131,9 @@ APPS = [
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/c2/43/bdc2437b-357e-8f26-283a-6bada0dc49bb/iphone63_5.png/600x1300bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/8a/d4/3f8ad43c-cf28-37ca-3d8a-5226f2875c5b/iphone63_6.png/600x1300bb.jpg",
                     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/07/3b/a0073b8d-c410-5037-d0f2-6168be8c9d88/iphone63_7.png/600x1300bb.jpg"]),
+    # Live Dec 22 2026. Has its own hand-written page at /agruu/ (videos, plans, support), so url points there.
+    dict(id=6850295018, slug="agruu", name="AGRUU", url="/agruu/", tagline="Argue it out with an AI cast, then call the ref. 18+.",
+         cat="Entertainment", accent="#FF6B1A", deep="#121219", tint="#FFE6D8"),
     dict(id=6758161277, slug="passee", name="PASSEE", tagline="Greeting cards that move. Turn your photos into beautiful postcards.",
          cat="Social", accent="#E8734A", deep="#13202B", tint="#FFE9DD", featured=2),
     dict(id=6801964305, slug="hawt-potato", name="Hawt Potato", full="HAWT POTATO", tagline="A fast, fun hot-potato party game.",

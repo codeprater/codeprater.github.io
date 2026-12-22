@@ -10,6 +10,8 @@
 <meta property="og:description" content="Everybody's got an opinion. Argue it out.">
 <meta property="og:image" content="https://praterapps.com/assets/apps/agruu/icon.jpg">
 <meta property="og:video" content="https://praterapps.com/media/agruu/agruu-iphone-ad.mp4">
+<meta name="apple-itunes-app" content="app-id=6850295018">
+<link rel="canonical" href="https://praterapps.com/agruu/">
 <link rel="icon" href="/assets/favicon.png">
 <style>
   :root { color-scheme: dark; }
@@ -23,7 +25,19 @@
   h1 { font-size: 44px; line-height: 1.05; margin: 18px 0 6px; letter-spacing: .02em; }
   .tag { font-size: 20px; font-weight: 700; color: #FF6B1A; margin: 0 0 12px; }
   header p { margin: 0 0 18px; color: rgba(255,255,255,.85); }
-  .status { display: inline-block; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,.1); font-size: 14px; font-weight: 600; }
+  .get { display: inline-block; padding: 15px 26px; border-radius: 999px; background: #FF6B1A; color: #121219; font-weight: 800; text-decoration: none; }
+  .get:hover { background: #ff8a4a; }
+  a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  header .fine, .fine { font-size: 14px; color: rgba(255,255,255,.72); margin: 14px 0 0; }
+  section { margin-top: 52px; }
+  .card { background: rgba(255,255,255,.06); border-radius: 22px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 19px; }
+  .card .price { color: #FF6B1A; font-weight: 700; margin: 0 0 8px; }
+  .card p { margin: 0; color: rgba(255,255,255,.82); }
+  .card p + p { margin-top: 10px; }
+  .card a { color: #FF8A4A; }
+  .narrow { max-width: 640px; margin-left: auto; margin-right: auto; }
+  .center { text-align: center; }
   h2 { font-size: 13px; font-weight: 800; letter-spacing: .1em; color: #FF6B1A; text-transform: uppercase; text-align: center; margin: 8px 0 20px; }
   .grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
   figure { margin: 0; background: rgba(255,255,255,.06); border-radius: 22px; padding: 14px; }
@@ -47,17 +61,18 @@
     <h1>AGRUU</h1>
     <div class="tag">Everybody's got an opinion. Argue it out.</div>
     <p>Got a hot take? Bring in any clip, photo or link. AGRUU reads it, lays out the sides, and you pick who you're up against. Argue it out loud with an original AI cast, then call the ref for facts, sources and a verdict.</p>
-    <span class="status">Coming soon to iPhone and iPad</span>
+    <a class="get" href="https://apps.apple.com/us/app/agruu/id6850295018">Get AGRUU on the App Store</a>
+    <p class="fine">Free to download, with optional subscriptions. For adults 18 and over.<br>iPhone, iPad, Apple Watch and Messages. Needs iOS 26 or later.</p>
   </header>
 
   <h2>See it in action</h2>
   <div class="grid">
     <figure class="phone">
-      <video src="/media/agruu/agruu-iphone-ad.mp4#t=0.1" controls playsinline preload="metadata"></video>
+      <video src="/media/agruu/agruu-iphone-ad.mp4" poster="/media/agruu/agruu-iphone-ad.jpg" controls playsinline preload="metadata"></video>
       <figcaption><b>The AGRUU ad</b><span>From hot take to verdict, on iPhone.</span></figcaption>
     </figure>
     <figure class="phone">
-      <video src="/media/agruu/agruu-iphone-preview.mp4#t=4" controls playsinline preload="metadata"></video>
+      <video src="/media/agruu/agruu-iphone-preview.mp4" poster="/assets/apps/agruu/shot2.jpg" controls playsinline preload="metadata"></video>
       <figcaption><b>iPhone preview</b><span>A walk through the app.</span></figcaption>
     </figure>
     <figure class="pad">
@@ -75,8 +90,43 @@
     <li>Clip it and share your win.</li>
   </ol>
 
+  <section>
+    <h2>What's inside</h2>
+    <div class="grid">
+      <div class="card"><h3>The cast</h3><p>Crashout, Receipts, Old School, Petty, Professor, Comedian, Devil's Advocate and more. Each one has its own voice and remembers your last round.</p></div>
+      <div class="card"><h3>The Show</h3><p>Put up to ten characters on a panel, pick your corner and watch a clip together.</p></div>
+      <div class="card"><h3>Fact Check</h3><p>The ref looks claims up on the web. The Receipts Board keeps facts, context and opinions apart.</p></div>
+      <div class="card"><h3>Group chats</h3><p>Send a hot take into Messages, let your friends vote, and have the ref settle it.</p></div>
+      <div class="card"><h3>Clip it</h3><p>Save a round as a video, with your face in the corner if you want it there.</p></div>
+      <div class="card"><h3>Your privacy</h3><p>Voice is turned into text on your device and recordings are never uploaded. Cloud AI uses Claude by Anthropic, only if you allow it.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Plans</h2>
+    <div class="grid">
+      <div class="card"><h3>Free</h3><p class="price">$0</p><p>Replies written on your device, plus a few ref calls and clips to try.</p></div>
+      <div class="card"><h3>Paid</h3><p class="price">$4.99 a month or $39.99 a year</p><p>Adds the cloud writer and more ref calls and clips.</p></div>
+      <div class="card"><h3>Premium</h3><p class="price">$9.99 a month or $79.99 a year</p><p>AGRUU's top plan.</p></div>
+    </div>
+    <p class="fine center">US prices. Subscriptions renew unless you cancel at least 24 hours before the period ends.</p>
+  </section>
+
+  <section id="support" class="narrow">
+    <h2>Support</h2>
+    <div class="card">
+      <p><b>Need help?</b> Email <a href="mailto:courtney@praterapps.com?subject=AGRUU%20support">courtney@praterapps.com</a> and tell us what device you're on and what happened.</p>
+      <p><b>Cancel or change a plan.</b> On your iPhone, open Settings, tap your name, tap Subscriptions, then tap AGRUU. For refunds, go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <p><b>Delete your data.</b> In AGRUU, open Settings and tap Delete my arguments and clips.</p>
+      <p><b>Report a reply.</b> You can report any reply in the app. We review reports within 24 hours.</p>
+      <p>AGRUU is entertainment. It isn't a medical or therapy app.</p>
+    </div>
+  </section>
+
+  <p class="center" style="margin-top:44px"><a class="get" href="https://apps.apple.com/us/app/agruu/id6850295018">Get AGRUU on the App Store</a></p>
+
   <footer>
-    Made by <a href="/">Prater Apps</a> · <a href="/privacy.html#agruu">Privacy</a> · <a href="mailto:courtney@praterapps.com">courtney@praterapps.com</a>
+    Made by <a href="/">Prater Apps</a> · <a href="#support">Support</a> · <a href="/privacy.html#agruu">Privacy</a> · <a href="mailto:courtney@praterapps.com">courtney@praterapps.com</a>
   </footer>
 </main>
 </body>

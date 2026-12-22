@@ -25,6 +25,7 @@
   .take b { color: #fff; }
   .verdict { border-top: 1px solid rgba(255,255,255,.15); padding-top: 12px; margin-top: 12px; }
   a.btn { display: block; padding: 16px 20px; border-radius: 18px; font-weight: 700; text-decoration: none; margin-bottom: 12px; }
+  a.btn:not(.second) { background: #FF6B1A; color: #121219; }
   a.second { background: rgba(255,255,255,.16); color: #fff; }
   small { display: block; margin-top: 18px; color: rgba(255,255,255,.65); }
   small a { color: inherit; }
@@ -35,7 +36,7 @@
 <main>
   <img src="/assets/apps/agruu/icon.jpg" alt="AGRUU app icon">
   <h1>You're in an argument</h1>
-  <p>Someone sent you an AGRUU card: friends pick a side, add their take, and a neutral ref names a winner. AGRUU is coming to iPhone, where these links will open the card right away, with no install needed.</p>
+  <p>Someone sent you an AGRUU card: friends pick a side, add their take, and a neutral ref names a winner. Get AGRUU on the App Store to argue back. It is for adults 18 and over.</p>
   <div class="card" id="card" hidden>
     <div class="label" id="whose"></div>
     <div class="quote" id="quote"></div>
@@ -45,6 +46,7 @@
       <div class="take"><b id="winner"></b> <span id="why"></span></div>
     </div>
   </div>
+  <a class="btn" href="https://apps.apple.com/us/app/agruu/id6850295018">Get AGRUU</a>
   <a class="btn second" href="/">More from Prater Apps</a>
   <small>Made by <a href="/">Prater Apps</a></small>
 </main>
