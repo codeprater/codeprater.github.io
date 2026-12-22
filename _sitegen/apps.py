@@ -168,7 +168,8 @@ GOOD TO KNOW
 SUPPORT
 Questions or a problem with the app? Email courtney@praterapps.com and we'll help."""),
     dict(id=6800102822, slug="storeemail", name="StoreeMail", tagline="Your email, told as stories you can watch and hear.",
-         cat="Productivity", accent="#7C4DFF", deep="#170F33", tint="#ECE4FF"),
+         cat="Productivity", accent="#7C4DFF", deep="#170F33", tint="#ECE4FF",
+         privacy="/apps/storeemail/privacy.html"),
     dict(id=6808848853, slug="ahem", name="Ahem.", tagline="Video messages in your own voice, for when a text isn't enough.",
          cat="Communication", accent="#E07B2E", deep="#140D08", tint="#FBE6D3"),
     dict(id=6757371181, slug="wis", name="W.I.S.", tagline="Who Is Speaking: say what you mean, and be heard.",

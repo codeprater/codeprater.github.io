@@ -384,7 +384,7 @@ def support_links(app):
     if app.get("links"):
         return "\n          ".join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(label)} <span>↗</span></a>' for label, u in app["links"])
     return (f'<a href="mailto:courtney@praterapps.com?subject={E(app["name"])}%20support">Get support <span>›</span></a>\n'
-            '          <a href="/privacy.html">Privacy Policy <span>›</span></a>')
+            f'          <a href="{app.get("privacy", "/privacy.html")}">Privacy Policy <span>›</span></a>')
 
 
 PROMO = {
