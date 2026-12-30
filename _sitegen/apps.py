@@ -148,6 +148,8 @@ APPS = [
               "Screens on three walls put you and up to 12 guests, six on each side of the aisle, inside the scene you choose. This one is a city at night. Come in a tux, a gown or a cape. The room matches you."),
              ("venue-garden", "Concept picture of the same chapel with a flower garden at sunset on three walls", "Same room, brand-new wedding",
               "The room stays put and the walls change, so one couple can marry over city lights and the next in a garden at sunset. Planned packages start at $99 for 30 minutes. Pick your world in the app and join the waitlist."),
+             ("venue-hero", "Concept picture of a couple in original superhero outfits and capes holding hands in the chapel, with a sunset city and the words Hero Wedding on the walls", "Dress the part. The room plays along.",
+              "Make it a theme wedding. This couple came as their own superheroes, so the walls turned into a comic-book city at sunset with their title in lights. An officiant marries you while up to 12 of your people watch from inside the story. Capes, gowns, tuxes or sneakers: every couple is welcome."),
          ],
          venue_note="Concept pictures made with AI. The chapel isn't open yet, and the finished space may look different.",
          gallery=[("city", "Detroit at night"), ("garden", "Garden"), ("stars", "Among the stars"), ("sea", "Under the sea")],
