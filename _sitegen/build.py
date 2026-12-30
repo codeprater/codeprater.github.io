@@ -526,7 +526,7 @@ def build_app(app):
   </section>
   {yappp_os.sections() if app['slug'] == 'yappp' else ''}
   {PROMO.get(app['slug'], '')}
-  {soon_gallery(app)}
+  {venue_gallery(app)}{soon_gallery(app)}
   {gallery}
   <section class="asec wrap" id="about-app" aria-labelledby="ft">
     <h2 id="ft">About {E(app['name'])}</h2>
@@ -626,6 +626,14 @@ def extra_sections():
   <!--/extra-->"""
 
 
+def venue_gallery(app):
+    """Optional photos with captions: venue=[(file name, alt, heading, caption)] with files in assets/apps/<slug>/<file>.jpg"""
+    if not app.get("venue"):
+        return ""
+    cards = "".join(f'''<figure style="margin:0 0 34px"><img src="/assets/apps/{app["slug"]}/{f}.jpg" alt="{E(a)}" width="1920" height="1080" loading="lazy" style="width:100%;height:auto;display:block;border-radius:18px"><figcaption style="margin-top:14px;max-width:68ch"><b style="display:block;font-size:1.25em;margin-bottom:6px">{E(h)}</b>{E(c)}</figcaption></figure>''' for f, a, h, c in app["venue"])
+    return f'''<section class="asec wrap" aria-labelledby="vn"><h2 id="vn">{E(app["venue_title"])}</h2><p style="max-width:68ch;margin-bottom:26px">{E(app["venue_intro"])}</p>{cards}<p class="fine">{E(app["venue_note"])}</p></section>'''
+
+
 def soon_gallery(app):
     """Optional pictures: gallery=[(file name, caption)] with files in assets/apps/<slug>/<file>.svg"""
     if not app.get("gallery"):
@@ -671,7 +679,7 @@ def build_soon(app):
       <img class="bigicon dup" src="{icon}" alt="">
     </div>
   </section>
-  {soon_gallery(app)}
+  {venue_gallery(app)}{soon_gallery(app)}
   <section class="asec wrap" id="about-app" aria-labelledby="ft">
     <h2 id="ft">About {E(name)}</h2>
     <div class="desc">

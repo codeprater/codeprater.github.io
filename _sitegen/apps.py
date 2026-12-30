@@ -139,6 +139,17 @@ APPS = [
          tagline="Pick a world. Get married in it.",
          cat="Lifestyle", accent="#FFC65C", deep="#0F2B30", tint="#FFE9C2",
          links=[("Support", "/apps/ready-or-knot/support.html"), ("Privacy Policy", "/apps/ready-or-knot/privacy.html")],
+         venue_title="Inside the chapel we're planning",
+         venue_intro="Ready or Knot is a quick, small wedding in a room that becomes the place you always pictured. Walk in, say I do, toast out back.",
+         venue=[
+             ("venue-storefront", "Concept picture of a brick storefront at night with a lit sign reading Ready or Knot", "One storefront, the whole wedding",
+              "Check in and touch up at the front, marry in the chapel, then toast on the back patio. One address, no banquet hall and no year of planning. We're looking for our space in Detroit now."),
+             ("venue-city", "Concept picture of a small chapel with city lights at night on three walls and twelve chairs", "The walls become your world",
+              "Screens on three walls put you and up to 12 guests, six on each side of the aisle, inside the scene you choose. This one is a city at night. Come in a tux, a gown or a cape. The room matches you."),
+             ("venue-garden", "Concept picture of the same chapel with a flower garden at sunset on three walls", "Same room, brand-new wedding",
+              "The room stays put and the walls change, so one couple can marry over city lights and the next in a garden at sunset. Planned packages start at $99 for 30 minutes. Pick your world in the app and join the waitlist."),
+         ],
+         venue_note="Concept pictures made with AI. The chapel isn't open yet, and the finished space may look different.",
          gallery=[("city", "Detroit at night"), ("garden", "Garden"), ("stars", "Among the stars"), ("sea", "Under the sea")],
          gallery_title="Four worlds to start with",
          desc="""Ready or Knot is a small wedding chapel we're planning in Detroit, where the walls become any world you pick. The app lets you look around, plan your day and join the waitlist.
