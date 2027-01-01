@@ -7,21 +7,41 @@
 .room .dot{width:10px;height:10px;border-radius:50%;background:#9aa0ab;flex:none}
 .room .dot.live{background:#22a45d;box-shadow:0 0 0 4px rgba(34,164,93,.18)}
 .room .dot.warn{background:#E9A93A}
-.room .get{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin:0 0 22px}
+.room .get{display:flex;margin-top:22px!important;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin:0 0 22px}
 .room .get p{margin:0;max-width:46ch}
 .room .btn{background:#1C2A60}
-.room .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.room .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin:0;padding:0;list-style:none}
 .room .card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 16px 14px;box-shadow:0 10px 24px -18px rgba(14,33,72,.45)}
-.room .kind{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
-  padding:4px 10px;border-radius:999px;background:#FCEFD8;color:#7a4a00;margin-bottom:8px}
-.room .kind.pro{background:#E3E9FF;color:#1C2A60}
-.room .kind.fit{background:#FDE3EC;color:#8a1f45}
 .room .card h3{margin:0 0 4px;font-size:18px;letter-spacing:-.01em;color:var(--ink)}
 .room .card .sub{margin:0 0 8px;color:var(--muted);font-size:14px}
-.room .card dl{margin:8px 0 0;font-size:14px;color:#3a3f4a}
-.room .card dt{font-weight:700;color:var(--ink);margin-top:6px}
-.room .card dd{margin:0}
 .room .badges{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0;padding:0;list-style:none}
 .room .badges li{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:#fafafa}
 .room .empty{text-align:center;padding:30px 18px;color:#3a3f4a}
 .room .fine{font-size:13px;color:var(--muted);margin-top:22px}
+.room .card h3{font-size:20px}
+.room .card h4{margin:14px 0 4px;font-size:13px;font-weight:700;color:var(--muted)}
+.room .items{list-style:none;margin:0;padding:0}
+.room .items li+li{border-top:1px solid var(--line)}
+.room .items button{all:unset;box-sizing:border-box;display:flex;gap:12px;align-items:center;justify-content:space-between;width:100%;min-height:52px;padding:8px 0;cursor:pointer;color:var(--ink)}
+.room .items button:focus-visible{outline:3px solid #1C2A60;outline-offset:2px;border-radius:8px}
+.room .items .t{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+.room .items small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.room .items .p{flex:none;font-weight:700;font-size:15px;color:#1C2A60}
+.room .report{display:inline-flex;align-items:center;min-height:44px;font-size:13px;color:var(--muted)}
+.room dialog{border:0;border-radius:24px;padding:24px;width:min(92vw,420px);color:var(--ink);background:#fff;box-shadow:0 30px 80px -20px rgba(14,33,72,.5)}
+.room dialog::backdrop{background:rgba(14,20,40,.5)}
+.room dialog h2{margin:4px 0;font-size:24px;letter-spacing:-.02em;overflow-wrap:anywhere}
+.room dialog .who,.room dialog .brand{margin:0;color:var(--muted);font-size:15px}
+.room dialog .price{margin:10px 0 16px;font-size:30px;font-weight:800}
+.room dialog .price:empty,.room dialog .brand:empty,.room dialog .fine:empty{display:none}
+.room dialog .btn{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+.room dialog .fine{margin-top:10px}
+.room dialog .close{all:unset;box-sizing:border-box;width:100%;min-height:48px;margin-top:8px;text-align:center;font-weight:600;cursor:pointer;color:#1C2A60}
+.room dialog .close:focus-visible{outline:3px solid #1C2A60;border-radius:12px}
+.room [hidden]{display:none!important}
+.room .how ol{margin:0 0 16px;padding-left:22px;font-size:17px;line-height:1.7}
+.room .how p{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.room .how .btn.ghost{background:transparent;color:#1C2A60;border:1.5px solid #1C2A60}
+.room .how{padding:22px}
+.room .how ol{list-style:decimal}
+.room .how li{padding-left:4px}

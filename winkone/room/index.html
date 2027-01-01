@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Wink One room — Prater Apps</title>
-<meta name="description" content="See who turned on their Wink One beacon at this event.">
+<title>Shop this room with Wink One — Prater Apps</title>
+<meta name="description" content="See what vendors at this event are selling and wearing. No app needed.">
 <link rel="canonical" href="https://praterapps.com/winkone/room/">
-<meta property="og:title" content="Wink One room — Prater Apps">
-<meta property="og:description" content="See who turned on their Wink One beacon at this event.">
+<meta property="og:title" content="Shop this room with Wink One — Prater Apps">
+<meta property="og:description" content="See what vendors at this event are selling and wearing. No app needed.">
 <meta name="theme-color" content="#FBF3E6">
 <link rel="icon" href="/assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,800..900&display=swap">
@@ -16,7 +16,7 @@
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta name="apple-itunes-app" content="app-id=6804324442">
-<link rel="stylesheet" href="/winkone/room/room.css?v=1">
+<link rel="stylesheet" href="/winkone/room/room.css?v=2">
 </head>
 <body>
 <a class="sr" href="#main">Skip to content</a>
@@ -42,18 +42,28 @@
   </div>
 </div>
 <main id="main" class="wrap room">
-  <p class="eyebrow">Wink One room</p>
-  <h1 id="roomTitle">Who's beaconing here</h1>
-  <p class="lede">People at this event who turned on their Wink One beacon. You only see what each person chose to share: no names, no photos.</p>
+  <p class="eyebrow">Wink One</p>
+  <h1 id="roomTitle">Shop this room</h1>
+  <p class="lede">Vendors here turned on their beacon. Tap anything to see the price and where to buy it. No app needed.</p>
   <p class="status" role="status" aria-live="polite"><span class="dot" id="roomDot"></span><span id="roomStatus">Loading…</span></p>
-  <div class="panel get">
-    <p><strong>Want to match and meet?</strong> Get Wink One to turn on your own beacon, send a Wink, and find people in the room with AR. 18+.</p>
-    <a class="btn" href="https://apps.apple.com/us/app/id6804324442">Get Wink One</a>
-  </div>
-  <h2 class="sr" id="roomCount">Beacons</h2>
+  <h2 class="sr" id="roomCount">Vendors</h2>
   <ul class="list" id="roomList" hidden></ul>
   <div class="panel empty" id="roomEmpty" hidden></div>
-  <p class="fine">Beacons turn off by themselves when their timer ends, in Ghost Mode, or when the event closes. <a href="/winkone/support/">Wink One support</a> · <a href="/privacy.html#wink-one">Privacy</a></p>
+  <div class="panel get">
+    <p><strong>Selling here too?</strong> Ask the event host for the vendor code, then open it in Wink One. 18+.</p>
+    <a class="btn" href="https://apps.apple.com/us/app/id6804324442">Get Wink One</a>
+  </div>
+  <p class="fine">You only see what each vendor chose to show. Vendors see how many people looked and tapped, never who. This page doesn't use cookies to do that. Cards come down when a vendor's beacon ends. <a href="/winkone/support/">Support</a> · <a href="/privacy.html#wink-one">Privacy</a></p>
+  <dialog id="itemSheet" aria-labelledby="itemTitle">
+    <p class="who" id="itemWho"></p>
+    <h2 id="itemTitle"></h2>
+    <p class="brand" id="itemBrand"></p>
+    <p class="price" id="itemPrice"></p>
+    <a class="btn" id="itemShop" target="_blank" rel="noopener noreferrer">Shop at the store</a>
+    <p class="ask" id="itemAsk">Ask about it at their table.</p>
+    <p class="fine" id="itemHost"></p>
+    <button type="button" class="close" id="itemClose">Close</button>
+  </dialog>
 </main>
 <footer class="gf">
   <div class="wrap cols">
@@ -70,6 +80,6 @@
 </footer>
 <script src="/assets/site.js?v=9" defer></script>
 <script src="/winkone/room/config.js?v=1"></script>
-<script src="/winkone/room/room.js?v=1" defer></script>
+<script src="/winkone/room/room.js?v=2" defer></script>
 </body>
 </html>
